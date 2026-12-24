@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+project=$(cd "$(dirname "$0")/.." && pwd)
+export PYTHONPATH="$project${PYTHONPATH:+:$PYTHONPATH}"
+export OMP_NUM_THREADS=${OMP_NUM_THREADS:-5} OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 MUJOCO_GL=egl
+exec "${SORBONNE_VENV:-$project/.venv}/bin/python" -P -m sorbonne "$@"

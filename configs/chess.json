@@ -1,0 +1,8 @@
+{
+  "engine": "mujoco",
+  "robot": true,
+  "chess": true,
+  "led": true,
+  "quality": "sh3",
+  "seed": 1209
+}

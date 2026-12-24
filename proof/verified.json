@@ -1,0 +1,154 @@
+{
+  "motion": {
+    "rtx": {
+      "links": 0.0,
+      "cameras": 0.0,
+      "objects": 0.0,
+      "q": 0.0,
+      "grip": 0.0
+    },
+    "studio": {
+      "links": 0.0,
+      "cameras": 0.0,
+      "objects": 0.0,
+      "q": 0.0,
+      "grip": 0.0
+    },
+    "mj": {
+      "links": 0.0,
+      "cameras": 0.0,
+      "objects": 0.0,
+      "q": 0.0,
+      "grip": 0.0
+    }
+  },
+  "scenes": {
+    "chess": {
+      "mujoco": {
+        "rig": 99,
+        "groups": 24,
+        "triangles": 1598400,
+        "colliders": 619
+      },
+      "isaac": {
+        "rig": 99,
+        "links": 7,
+        "materials": 24,
+        "triangles": 1598400,
+        "colliders": 619
+      }
+    },
+    "chess_led": {
+      "mujoco": {
+        "rig": 99,
+        "groups": 24,
+        "triangles": 1598400,
+        "colliders": 619
+      },
+      "isaac": {
+        "rig": 99,
+        "links": 7,
+        "materials": 24,
+        "triangles": 1598400,
+        "colliders": 619
+      }
+    },
+    "drop": {
+      "mujoco": {
+        "rig": 99,
+        "groups": 24,
+        "triangles": 1598400,
+        "colliders": 424
+      },
+      "isaac": {
+        "rig": 99,
+        "links": 7,
+        "materials": 24,
+        "triangles": 1598400,
+        "colliders": 424
+      }
+    },
+    "stand": {
+      "mujoco": {
+        "rig": 99,
+        "groups": 24,
+        "triangles": 1598400,
+        "colliders": 422
+      },
+      "isaac": {
+        "rig": 99,
+        "links": 7,
+        "materials": 24,
+        "triangles": 1598400,
+        "colliders": 422
+      }
+    },
+    "empty": {
+      "mujoco": {
+        "rig": 37,
+        "groups": 0,
+        "triangles": 0,
+        "colliders": 386
+      },
+      "isaac": {
+        "rig": 37,
+        "links": 0,
+        "materials": 0,
+        "triangles": 0,
+        "colliders": 386
+      }
+    }
+  },
+  "render": {
+    "rig": 99,
+    "links": 7,
+    "materials": 24,
+    "triangles": 1598400,
+    "colliders": 127
+  },
+  "d415": {
+    "shoulder_down": {
+      "down_deg": 33.9703813822497,
+      "glass_axis_error_deg": 0.0,
+      "collision_delta_mj_usd_mm": 1.8964134490269451e-06,
+      "max_hull_to_shell_mm": 0.18916579081192103,
+      "center_mm": [
+        59.354271695113596,
+        -114.4212160257845,
+        456.87597156195363
+      ]
+    },
+    "shoulder_up": {
+      "down_deg": -0.0,
+      "glass_axis_error_deg": 2.4148365394514667e-06,
+      "collision_delta_mj_usd_mm": 1.8898019565757836e-06,
+      "max_hull_to_shell_mm": 0.00010423961446300586,
+      "center_mm": [
+        60.76760782148779,
+        -113.91874115687502,
+        488.87597156195363
+      ]
+    },
+    "body_gap_z_mm": 7.0816650390625,
+    "ray_at_table_mm": [
+      -9.924990424523568,
+      -400.11205653446603,
+      2.146842367478472e-14
+    ],
+    "board_center_px": [
+      1068.2372690213947,
+      825.8465439682949
+    ]
+  },
+  "inputs": {
+    "d415_housing.stl": "3539059d799c6870292030786070158f94c30349ca51cd6a2158fbbd3090d03c",
+    "d405.stl": "a248f41149d12b28311829feecbe7a80cf1481fd05e0f5df2c4c7ecd556edd48",
+    "d455.stl": "47e8321db7cb42291810c69329ab10b601108d651dfcac28bfc12469fa142fa6"
+  },
+  "outputs": {
+    "artifacts/robot.json": "3c779b935d38774297cb08002886e07e970af4a1071d56acf34b8fb1d0c7ccff",
+    "artifacts/visual.pkl": "0b52fa612737eb56e1fcb2af4274262b1758de2a96111b7353b7e0d5563c71d9",
+    "source/Isaac/PhysicalChess.usdc": "9a6eade585108b00b8c24b96332cf0fba763be359bd748a91bc7f648eb443b58",
+    "scenes/manifest.json": "35be3f3701be06e57057154a3b4a51d97ce1f603ba96e311b52e0fde587e872d"
+  }
+}

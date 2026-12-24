@@ -1,0 +1,20 @@
+{
+  "engine": "mujoco",
+  "robot": true,
+  "chess": true,
+  "objects": [],
+  "cameras": [
+    "wrist",
+    "shoulder_down",
+    "left",
+    "right"
+  ],
+  "seed": 0,
+  "physics_hz": 240,
+  "hz": 15,
+  "quality": "rtx-speed",
+  "led": false,
+  "background": "hybrid",
+  "camera_profile": true,
+  "appearance_seed": null
+}

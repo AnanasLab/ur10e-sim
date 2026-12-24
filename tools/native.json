@@ -1,0 +1,767 @@
+[
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-06/ssh-robot-sorbonne/work/20261206-223008-111571-cam0.mp4",
+  "duration_seconds": 1.304,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   0.271666667,
+   0.543333333,
+   0.815,
+   1.086666667
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-06/ssh-robot-sorbonne/work/20261206-223008-111571-cam1.mp4",
+  "duration_seconds": 1.269,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   0.264375,
+   0.52875,
+   0.793125,
+   1.0575
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-06/ssh-robot-sorbonne/work/20261206-223008-111571-cam2.mp4",
+  "duration_seconds": 1.48,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   0.308333333,
+   0.616666667,
+   0.925,
+   1.233333333
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-06/ssh-robot-sorbonne/work/20261206-223008-111571-cam3.mp4",
+  "duration_seconds": 1.576,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   0.328333333,
+   0.656666667,
+   0.985,
+   1.313333333
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-06/ssh-robot-sorbonne/work/20261206-223008-111571-cam4.mp4",
+  "duration_seconds": 1.576,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   0.328333333,
+   0.656666667,
+   0.985,
+   1.313333333
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-2/outputs/sorbonne-pawn-snake-shoulder.mp4",
+  "duration_seconds": 789,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   41.428599184,
+   82.714271471,
+   124.000013513,
+   165.2856858,
+   206.571427841,
+   247.857169882,
+   289.285699312,
+   330.571441354,
+   371.857113641,
+   394.571428571,
+   435.857170613,
+   477.1428429,
+   518.428584941,
+   559.857114371,
+   601.142856412,
+   642.428598454,
+   683.714270741,
+   725.000012782,
+   766.285685069
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-2/outputs/sorbonne-pawn-snake-side.mp4",
+  "duration_seconds": 786.7142857142857,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   41.285700043,
+   82.428542942,
+   123.571455597,
+   164.857155639,
+   205.999998539,
+   247.142841439,
+   288.428541482,
+   329.571454136,
+   370.714297036,
+   393.428571429,
+   434.571414328,
+   475.857114371,
+   517.000027025,
+   558.142869925,
+   599.428569968,
+   640.571412868,
+   681.714255767,
+   723.000025564,
+   764.142868464
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-2/outputs/sorbonne-pawn-snake-timelapse.mp4",
+  "duration_seconds": 62.96666666666667,
+  "has_audio": false,
+  "source_fps": 30,
+  "sampled_pts": [
+   0,
+   6.600008862,
+   13.200017725,
+   19.800026587,
+   26.399970345,
+   32.999979208,
+   39.566654737,
+   46.166663599,
+   52.766672461,
+   59.366681324
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-2/work/snake-media/lower/shoulder.mp4",
+  "duration_seconds": 737.5714285714286,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   38.714310183,
+   77.285693469,
+   115.857146509,
+   154.571456692,
+   193.142839978,
+   231.714293018,
+   270.428603202,
+   308.999986487,
+   347.571439528,
+   368.857142857,
+   407.428595897,
+   446.142836326,
+   484.714289366,
+   523.285742407,
+   561.999982835,
+   600.571435876,
+   639.142888916,
+   677.857129344,
+   716.428582385
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-2/work/snake-media/lower/side.mp4",
+  "duration_seconds": 736.4285714285714,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   38.571397164,
+   77.142864082,
+   115.714261245,
+   154.285728164,
+   192.857125327,
+   231.428592245,
+   269.999989409,
+   308.571456327,
+   347.142853491,
+   368.285714286,
+   406.857111449,
+   445.428578367,
+   483.999975531,
+   522.571442449,
+   560.99998247,
+   599.571449388,
+   638.142846552,
+   676.71431347,
+   715.285710634
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-2/work/snake-media/prepared/shoulder.mp4",
+  "duration_seconds": 51.42857142857143,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   5.428578002,
+   10.857156005,
+   16.285734007,
+   21.571454866,
+   27.000032869,
+   32.428541116,
+   37.714261976,
+   43.142839978,
+   48.57141798
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-2/work/snake-media/prepared/side.mp4",
+  "duration_seconds": 50.285714285714285,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   5.285748615,
+   10.571427476,
+   15.857176091,
+   21.142854952,
+   26.428603567,
+   31.714282427,
+   37.000031043,
+   42.14285276,
+   47.428601376
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/ChessReflections/sorbonne-chess-comparison.mp4",
+  "duration_seconds": 61.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   10.749993686,
+   21.249987372,
+   31.999981058,
+   42.499974744,
+   53.250029465
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/ChessReflectionsSoft/sorbonne-chess-comparison.mp4",
+  "duration_seconds": 61.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   10.749993686,
+   21.249987372,
+   31.999981058,
+   42.499974744,
+   53.250029465
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/ChessReplay/sorbonne-chess-comparison.mp4",
+  "duration_seconds": 30.75,
+  "has_audio": false,
+  "source_fps": 8,
+  "sampled_pts": [
+   0,
+   5.375027361,
+   10.624993686,
+   16.000021047,
+   21.249987372,
+   26.625014733
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/ChessReplayHD/sorbonne-chess-comparison.mp4",
+  "duration_seconds": 61.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   10.749993686,
+   21.249987372,
+   31.999981058,
+   42.499974744,
+   53.250029465
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/FivePlanes/Empty/pairs.mp4",
+  "duration_seconds": 61.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   10.749993686,
+   21.249987372,
+   31.999981058,
+   42.499974744,
+   53.250029465
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/Joint/replay.mp4",
+  "duration_seconds": 61.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   10.749993686,
+   21.249987372,
+   31.999981058,
+   42.499974744,
+   53.250029465
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/Rounded/replay.mp4",
+  "duration_seconds": 61.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   10.749993686,
+   21.249987372,
+   31.999981058,
+   42.499974744,
+   53.250029465
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/chess_hd/sorbonne-chess-comparison.mp4",
+  "duration_seconds": 10,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   1.724137931,
+   3.448275862,
+   5.172413793,
+   6.896551724,
+   8.620689655
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/chess_replay/mini.mp4",
+  "duration_seconds": 30.75,
+  "has_audio": false,
+  "source_fps": 8,
+  "sampled_pts": [
+   0,
+   5.375027361,
+   10.624993686,
+   16.000021047,
+   21.249987372,
+   26.625014733
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/chess_replay/preview.mp4",
+  "duration_seconds": 2,
+  "has_audio": false,
+  "source_fps": 8,
+  "sampled_pts": [
+   0,
+   0.344827586,
+   0.689655172,
+   1.034482759,
+   1.379310345,
+   1.724137931
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/five/empty/pairs.mp4",
+  "duration_seconds": 22.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   3.879310345,
+   7.75862069,
+   11.637931034,
+   15.517241379,
+   19.396551724
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/five/real.mp4",
+  "duration_seconds": 61.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   10.749993686,
+   21.249987372,
+   31.999981058,
+   42.499974744,
+   53.250029465
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/joint/replay.mp4",
+  "duration_seconds": 12.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   2.155172414,
+   4.310344828,
+   6.465517241,
+   8.620689655,
+   10.775862069
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/rounded/replay.mp4",
+  "duration_seconds": 7.5,
+  "has_audio": false,
+  "source_fps": 4,
+  "sampled_pts": [
+   0,
+   1.293103448,
+   2.586206897,
+   3.879310345,
+   5.172413793,
+   6.465517241
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/black-promotion.mp4",
+  "duration_seconds": 19.75,
+  "has_audio": false,
+  "source_fps": 20,
+  "sampled_pts": [
+   0,
+   3.405172414,
+   6.810344828,
+   10.215517241,
+   13.620689655,
+   17.025862069
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/budapest.mp4",
+  "duration_seconds": 28.12,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   4.848275862,
+   9.696551724,
+   14.544827586,
+   19.393103448,
+   24.24137931
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/capture-comparison.mp4",
+  "duration_seconds": 11,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   1.896551724,
+   3.793103448,
+   5.689655172,
+   7.586206897,
+   9.482758621
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/match11/game11.mp4",
+  "duration_seconds": 181.92,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   31.399970366,
+   62.760018858,
+   94.119989224,
+   125.480037716,
+   156.840008082
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/match11/knight.mp4",
+  "duration_seconds": 24.08,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   4.151724138,
+   8.303448276,
+   12.455172414,
+   16.606896552,
+   20.75862069
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/match12/game12.mp4",
+  "duration_seconds": 87.6,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   15.120010776,
+   30.240021552,
+   45.320032328,
+   60.439964978,
+   75.519975754
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/speedstudy/comparison.mp4",
+  "duration_seconds": 31.56,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   5.47997306,
+   10.920024246,
+   16.359997306,
+   21.799970366,
+   27.240021552
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/match.mp4",
+  "duration_seconds": 55.6,
+  "has_audio": false,
+  "source_fps": 20,
+  "sampled_pts": [
+   0,
+   9.599976428,
+   19.199952856,
+   28.80002694,
+   38.350003367,
+   47.949979795
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/promotion.mp4",
+  "duration_seconds": 12.44,
+  "has_audio": false,
+  "source_fps": 25,
+  "sampled_pts": [
+   0,
+   2.144827586,
+   4.289655172,
+   6.434482759,
+   8.579310345,
+   10.724137931
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/real/move.mp4",
+  "duration_seconds": 36.8,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": [
+   0,
+   3.853403141,
+   7.706806283,
+   11.560209424,
+   15.413612565,
+   19.267015707,
+   23.120418848,
+   26.97382199,
+   30.827225131,
+   34.680628272
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/board/shoulder_down.mp4",
+  "duration_seconds": 11.266666666666667,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": []
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/board/wrist.mp4",
+  "duration_seconds": 11.333333333333334,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": []
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/kn/shoulder_down.mp4",
+  "duration_seconds": 42.8,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": []
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/kn/wrist.mp4",
+  "duration_seconds": 42.86666666666667,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": []
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live/take1/shoulder.mp4",
+  "duration_seconds": 108.85714285714286,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   11.428578367,
+   22.857156735,
+   34.285735102,
+   45.71431347,
+   57.000034695,
+   68.428543308,
+   79.857121675,
+   91.285700043,
+   102.71427841
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live/take1/side.mp4",
+  "duration_seconds": 107.71428571428571,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   11.28574898,
+   22.571428206,
+   33.857177187,
+   45.142856412,
+   56.428605393,
+   67.714284619,
+   79.000033599,
+   90.285712825,
+   101.571461805
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live/take2/shoulder.mp4",
+  "duration_seconds": 61.857142857142854,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   6.571426015,
+   12.999994887,
+   19.571420902,
+   25.999989774,
+   32.428558646,
+   38.999984661,
+   45.428553533,
+   51.857122406,
+   58.428548421
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live/take2/side.mp4",
+  "duration_seconds": 60.714285714285715,
+  "has_audio": false,
+  "source_fps": 7,
+  "sampled_pts": [
+   0,
+   6.428596628,
+   12.857123501,
+   19.142862986,
+   25.571459614,
+   31.857129344,
+   38.285725972,
+   44.571395703,
+   50.999992331,
+   57.285731816
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/pre/219.mkv",
+  "duration_seconds": 5.999,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": [
+   0,
+   0.628167539,
+   1.256335079,
+   1.884502618,
+   2.512670157,
+   3.140837696,
+   3.769005236,
+   4.397172775,
+   5.025340314,
+   5.653507853
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/pre/272.mkv",
+  "duration_seconds": 5.999,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": [
+   0,
+   0.628167539,
+   1.256335079,
+   1.884502618,
+   2.512670157,
+   3.140837696,
+   3.769005236,
+   4.397172775,
+   5.025340314,
+   5.653507853
+  ]
+ },
+ {
+  "p": "/Users/user/Documents/Codex/2026-12-10/new-chat/work/pre/65.mkv",
+  "duration_seconds": 5.999,
+  "has_audio": false,
+  "source_fps": 15,
+  "sampled_pts": [
+   0,
+   0.628167539,
+   1.256335079,
+   1.884502618,
+   2.512670157,
+   3.140837696,
+   3.769005236,
+   4.397172775,
+   5.025340314,
+   5.653507853
+  ]
+ },
+ {
+  "p": "/Users/user/Downloads/IMG_1271.mp4",
+  "duration_seconds": 145.16666666666666,
+  "has_audio": true,
+  "source_fps": 30,
+  "audio_windows": [
+   [
+    0,
+    49
+   ],
+   [
+    49,
+    97
+   ],
+   [
+    97,
+    121
+   ],
+   [
+    121,
+    145.16666666666666
+   ]
+  ]
+ },
+ {
+  "p": "/Users/user/Downloads/IMG_1272.mp4",
+  "duration_seconds": 37.63333333333333,
+  "has_audio": true,
+  "source_fps": 30,
+  "audio_windows": [
+   [
+    0,
+    24
+   ],
+   [
+    24,
+    37.63333333333333
+   ]
+  ]
+ }
+]

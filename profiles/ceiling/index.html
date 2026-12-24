@@ -1,0 +1,220 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Гибрид · UR10e · Камеры Sorbonne</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;--bg:#101315;--panel:#191e21;--line:#333a3e;--dim:#a7b2b8;--text:#f2f5f6;--mint:#7be4c0;--mono:ui-monospace,"SF Mono",Menlo,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,select,input{font:inherit;color:inherit}button,select{cursor:pointer;white-space:nowrap;background:#262c30;border:1px solid transparent;border-radius:8px;padding:7px 12px;transition:background .12s}button:hover,select:hover{background:#394146}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:3px}button:active{background:#454e53}button:disabled{opacity:.4;cursor:wait}button.on{color:#0a2620;background:var(--mint);font-weight:600}
+header{border-bottom:1px solid var(--line)}header>div,.wrap{max-width:1960px;margin:auto;padding:0 clamp(14px,2.5vw,44px)}header>div,.line,nav,.status,.steps,.axis,.tag,footer{display:flex;align-items:center;gap:10px}header>div,.line,footer{justify-content:space-between}
+header>div{height:65px}.logo{display:flex;align-items:center;gap:13px;letter-spacing:-.4px;font-size:19px;font-weight:620}.logo svg{color:var(--mint)}.logo span{color:var(--dim);font-size:16px;font-weight:440;border-left:1px solid var(--line);padding-left:14px}
+.status{font-size:13px;color:var(--dim);gap:8px}.status:before{content:'';width:8px;height:8px;border-radius:50%;background:#ffc069}.status.ok:before{background:var(--mint);box-shadow:0 0 9px #7be4c045}.status.bad:before{background:#ff806d}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 334px;gap:22px;padding-block:22px;align-items:start}
+.viewer{min-width:0}.bar{margin-bottom:14px}nav{gap:4px;flex-wrap:wrap}nav button{background:transparent;color:#bec8cc;padding:7px 11px;font-size:14px}
+#wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;position:relative}
+#wall.single{grid-template-columns:minmax(0,1fr)}.cam{position:relative;border-radius:12px;overflow:hidden;display:block;width:100%;padding:0;border:0;background:#090c0d;aspect-ratio:16/10;cursor:zoom-in}.cam:nth-of-type(n+3){aspect-ratio:16/9}.cam img{display:block;width:100%;height:100%;object-fit:contain}.single .cam{max-height:calc(100svh - 222px);cursor:zoom-out}.cam b{position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:6px;background:#0e151adb;font-size:13px;font-weight:550}.cam span{position:absolute;bottom:10px;right:10px;padding:4px 7px;border-radius:5px;background:#0e151abb;color:#f9fafb;font:11px var(--mono);opacity:0;transition:opacity .16s}.cam:hover span,.single .cam span{opacity:1}
+[hidden]{display:none!important}#statusbar{position:absolute;inset:0;background:#171c1ef7;border-radius:10px;display:grid;place-items:center;text-align:center;color:var(--dim);padding:15px;z-index:2}#retry{margin-top:14px;color:var(--mint)}
+small,.dim,footer{color:var(--dim);font-size:13px}footer{margin-top:13px;flex-wrap:wrap;gap:6px;font-size:12px}
+#speed,.mono,output{font-family:var(--mono);font-variant-numeric:tabular-nums}#speed{font-size:12px;color:var(--dim)}
+aside{background:var(--panel);border:1px solid var(--line);padding:16px 19px;border-radius:14px}
+h2,h3,p{margin:0}h2{font-weight:600;font-size:19px;letter-spacing:-.3px}h3{font-size:14px;font-weight:580}#home{color:var(--mint);background:transparent;padding:3px}#home:hover{background:#233b32}
+#preset{width:100%;margin:13px 0 15px;border-color:var(--line);padding:8px}
+.joint{display:grid;align-items:center;grid-template-columns:1fr auto;gap:0 7px;margin:3px 0 8px}.joint label{font-size:13px}.joint label span{font:12px var(--mono);color:var(--dim);margin-right:10px}output{font-size:13px;color:var(--mint)}
+.slide{grid-column:1/-1;display:flex;gap:8px;align-items:center}.slide button{width:25px;height:24px;line-height:1;padding:0;border-radius:5px;font-size:16px}input[type=range]{--p:50%;width:100%;margin:0;min-width:50px;cursor:ew-resize;appearance:none;height:24px;touch-action:none;background:transparent}input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(to right,#5db798 var(--p),#3d474c var(--p))}input[type=range]::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:50%;background:var(--mint);margin-top:-5px}input[type=range]::-moz-range-track{height:4px;background:#47565c}input[type=range]::-moz-range-thumb{background:var(--mint);border:none;border-radius:50%}
+.rule{border-top:1px solid var(--line);padding-top:13px;margin-top:12px}.axis{gap:6px;justify-content:space-between}.axis button{padding:7px 1px;flex:1;border:1px solid #3a4246;font:14px var(--mono)}.axis button:hover{color:var(--mint)}
+#step{font-size:12px;padding:4px 6px}.axes{margin:9px 0 8px}.axes p{padding-top:6px}#tcp{font:12px/1.6 var(--mono);color:#cbd7d9}.hint{font-size:12px;line-height:1.5;color:#9eabad}#notice{color:#ffc069}
+@media(min-width:1480px){.wrap{grid-template-columns:minmax(0,1fr) 360px}aside{padding:21px 22px}.joint{margin-bottom:11px}}
+@media(max-height:830px) and (min-width:990px){header>div{height:52px}.wrap{padding-block:14px;gap:17px}aside{padding:12px 16px}.joint{margin:0 0 4px}.rule{margin-top:9px;padding-top:9px}#preset{margin:8px 0 10px}.slide button{height:22px}.axes{margin:6px 0}.bar{margin-bottom:10px}}
+@media(max-width:1100px){.wrap{grid-template-columns:minmax(0,1fr) 292px;gap:14px}#speed{display:none}aside{padding:13px}.bar{margin-bottom:10px}nav button{padding:6px 9px}.logo span{font-size:14px}}
+@media(max-width:875px){.wrap{grid-template-columns:1fr;padding-top:14px}header>div{height:54px}.cam b{top:6px;left:6px;font-size:11px;padding:3px 7px}#wall{gap:6px}.logo span{display:none}#joints{display:grid;grid-template-columns:1fr 1fr;gap:3px 18px}.logo{font-size:16px;gap:8px}.status{font-size:11px}#viewer{position:sticky;top:0;z-index:3;background:var(--bg);padding:5px 0 9px}footer{margin-top:6px}footer span:first-child{display:none}.single .cam{max-height:44svh}}
+@media(max-width:560px){#joints{grid-template-columns:1fr}nav{gap:1px}nav button{padding:6px;font-size:12px}.wrap{padding-inline:10px}footer{font-size:11px}.cam{border-radius:7px}.status{max-width:48%}.logo svg{width:21px}.slide button{height:29px;width:32px}.bar{overflow:auto}#home{padding:5px}nav{flex-wrap:nowrap}.joint{margin-bottom:4px}}
+@media(max-width:875px) and (max-height:680px){#viewer{position:static}}
+#tcp{white-space:pre-wrap}#statusbar{min-height:120px}
+#colorbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;margin-top:12px;color:var(--dim)}
+#colorbar label{cursor:pointer;display:flex;align-items:center;gap:6px;color:var(--text);font-weight:550}
+#color{accent-color:var(--mint);width:17px;height:17px;margin:0}
+#colorbar a,#upgrade{color:var(--mint);text-underline-offset:3px}
+#colorbar a{margin-left:auto}
+</style></head><body>
+<header><div><div class="logo"><svg width="27" height="27" viewBox="0 0 32 32" stroke="currentColor" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 28h13M7 24l6-10M12 24l4-8M18 11l7-4M23 4l5 6M27 12l2 4M23 14l2 4"/><circle cx="14" cy="11" r="5"/><circle cx="10" cy="24" r="3"/></svg>UR10e <span>Sorbonne · Isaac Sim</span></div><div class="status" id="status">Подключение к RTX 5090</div></div></header>
+<main class="wrap">
+<section class="viewer" id="viewer">
+<div class="line bar"><nav id="tabs" aria-label="Камеры"></nav><div id="speed"></div></div>
+<div id="wall"><div id="statusbar"><div><div id="wait">Загружаю сцену с четырьмя камерами…</div><button id="retry" hidden>Повторить</button></div></div></div>
+<div id="colorbar" hidden><label><input type="checkbox" id="color" checked>Цвет камеры</label><span id="colorInfo"></span><a href="/compare" target="_blank" rel="noopener">Скорость и сравнение с записью ↗</a></div>
+<a id="upgrade" hidden href="http://127.0.0.1:18766/#move-24">Открыть версию с калибровкой цвета ↗</a>
+<footer><span id="guide">Нажмите на камеру, чтобы открыть её в полном разрешении.</span><span id="telemetry">9 потолочных панелей · RTX Speed</span></footer>
+</section>
+<aside><div class="line"><h2>Управление рукой</h2><button id="home" title="Вернуть начальное положение">↺ Сброс</button></div>
+<select id="preset" aria-label="Поза руки"><option value="center">Над доской</option><option value="0">Общий вид сверху</option><option value="1">У фигур · ход 24</option><option value="2">Слева от центра</option><option value="3">Справа от центра</option><option value="custom" disabled>Своя поза</option></select>
+<div id="joints"></div>
+<div class="rule" id="gripper"></div>
+<div class="rule"><div class="line"><h3>Сдвиг захвата</h3><select id="step" aria-label="Шаг сдвига"><option>5 мм</option><option selected>25 мм</option><option>50 мм</option></select></div>
+<div class="axes"><div class="axis" id="axis"></div><p id="tcp"></p><p id="notice" hidden></p></div></div>
+<div class="hint rule">Только симуляция. Фигуры неподвижны, столкновения отключены. Координаты заданы от основания робота.</div></aside></main><script>
+'use strict'
+const $=id=>document.getElementById(id), cams={grid:'Все 4',left:'Левая',right:'Правая',shoulder_down:'Плечо',wrist:'Запястье'}
+let cam='grid',config,q=[],pre=58,preset='center',init=false,busy=false,pending=null,rev=0,xyz=false,settle=0,failed=false,viewed=0,seenAt=0
+const labels=['Основание','Плечо','Локоть','Запястье 1','Запястье 2','Запястье 3','Захват']
+const bounds=[[-105,255],[-270,90],[-90,270],[-300,60],[-270,90],[-180,180],[0,255]]
+const headers={'X-Arm':'1','Content-Type':'application/json'}
+function stat(s,state='ok'){$('status').textContent=s;$('status').className='status '+state}
+function block(b){document.querySelectorAll('#color,aside input,aside button,aside select,nav button').forEach(v=>v.disabled=b)}
+function sync(){
+ labels.forEach((_,i)=>{
+   const r=$('s'+i),v=i===6?pre:q[i]
+   if(v<+r.min)r.min=Math.max(-360,Math.floor(v));if(v>+r.max)r.max=Math.min(360,Math.ceil(v))
+   r.value=v;r.style.setProperty('--p',100*(v-r.min)/(r.max-r.min)+'%')
+   $('val'+i).textContent=i===6?Math.round(pre/2.55)+'% сжатия':v.toFixed(1).replace('.',',')+'°'
+ })
+ $('preset').value=preset
+}
+function anchor(){
+ if(location.hash==='#move-24'){cam='wrist';choose('1');return}
+ if(config.review&&/^#room-[0-4]$/.test(location.hash))choose(location.hash.slice(1))
+ else choose('center')
+}
+function choose(name){
+ if(!init||xyz)return
+ if(name.startsWith('room-') && config.review){
+    const n=Number(name.slice(5))
+    q=config.review[n].slice();pre=102;preset=name;sync();showCam('wrist');return
+ }
+ q=name==='center'?config.presets[0].map((x,i)=>x*.38+config.presets[1][i]*.62):config.presets[+name].slice()
+ pre=58;preset=name;sync();showCam(cam)
+}
+function showCam(key){
+ if(xyz||failed)return
+ cam=key
+ $('wall').classList.toggle('single',cam!=='grid')
+ for(const k in cams){$('tab'+k).classList.toggle('on',k===key);if(k!=='grid')$('view'+k).hidden=cam!=='grid'&&k!==cam}
+ $('guide').textContent=cam==='grid'?'Нажмите на камеру, чтобы открыть её в полном разрешении.':'Нажмите на изображение или Esc, чтобы вернуться к четырём камерам.'
+ if(init&&!xyz)queue(false)
+}
+function setup(){
+ for(const [k,label] of Object.entries(cams)){
+    const tab=document.createElement('button');tab.id='tab'+k;tab.textContent=label;tab.onclick=()=>showCam(k)
+    $('tabs').append(tab)
+    if(k==='grid')continue
+    const b=document.createElement('button');b.id='view'+k;b.className='cam';b.setAttribute('aria-label',label)
+    b.innerHTML='<img alt="" draggable="false"><b>'+label+'</b><span></span>'
+    b.onclick=()=>showCam(cam===k?'grid':k);$('wall').append(b)
+ }
+ labels.forEach((label,i)=>{
+   const [lo,hi]=bounds[i],box=document.createElement('div');box.className='joint'
+   box.innerHTML='<label for="s'+i+'">'+(i===6?'':'<span>J'+(i+1)+'</span>')+label+'</label><output id="val'+i+'"></output><div class="slide"><button aria-label="'+label+' минус">−</button><input type="range" id="s'+i+'" min="'+lo+'" max="'+hi+'" step="'+(i===6?1:.1)+'"><button aria-label="'+label+' плюс">+</button></div>'
+   $(i===6?'gripper':'joints').append(box)
+   const r=$('s'+i)
+   function adjust(v,live){
+     if(!init||xyz)return
+     v=Math.min(+r.max,Math.max(+r.min,v))
+     if(i===6)pre=v;else{q[i]=v;preset='custom'}
+     sync();queue(live)
+   }
+   r.oninput=()=>adjust(+r.value,true)
+   r.onchange=()=>queue(false)
+   if(i===6)r.title='Слева открыт, справа закрыт'
+   box.querySelectorAll('button').forEach((b,sign)=>b.onclick=e=>adjust((i===6?pre:q[i])+(sign?1:-1)*(i===6?10:e.shiftKey?5:1),true))
+ })
+ for(let i=0;i<3;i++)for(const s of [-1,1]){
+    const b=document.createElement('button');b.textContent='XYZ'[i]+(s===1?'+':'−')
+    b.onclick=()=>{if(!init||xyz)return
+       const d=[0,0,0];d[i]=s*parseInt($('step').value)
+       xyz=true;block(true);queue(false,d)}
+    $('axis').append(b)
+ }
+ $('preset').onchange=e=>choose(e.target.value)
+ $('color').onchange=()=>queue(false)
+ $('home').onclick=()=>choose('center')
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!xyz)showCam('grid')})
+ showCam('grid');block(true)
+}
+function queue(live,delta){
+ if(!init||failed)return
+ clearTimeout(settle)
+ $('notice').hidden=true
+ pending={id:++rev,request:{q:q.slice(),pre,cam,live,...(config.cameraColor?{color:$('color').checked}:{}),...(delta?{delta}:{})}}
+ if(live)settle=setTimeout(()=>{if(!xyz)queue(false)},280)
+ if(!busy)pump()
+}
+async function pump(){
+ if(busy||!pending||failed)return
+ busy=true
+ const {request,id}=pending;pending=null
+ const start=performance.now()
+ stat('Рендер · RTX 5090','')
+ try{
+   const res=await fetch('/frame',{method:'POST',headers,body:JSON.stringify(request)})
+   if(!res.ok)throw Error('нет связи')
+   const arr=new Uint8Array(await res.arrayBuffer()),nl=arr.indexOf(10)
+   const m=JSON.parse(new TextDecoder().decode(arr.subarray(0,nl)))
+   let off=nl+1
+   const images=await Promise.all(m.cam.map((k,i)=>{
+      const tag=new Image(),u=URL.createObjectURL(new Blob([arr.subarray(off,off+=m.sizes[i])],{type:'image/jpeg'}))
+      tag.src=u;tag.alt='';tag.draggable=false
+      return tag.decode().then(()=>[k,tag]).finally(()=>URL.revokeObjectURL(u))
+   }))
+   if(request.delta){
+      q=m.q;preset='custom';sync();xyz=false;block(false)
+      if(!m.moveOk){$('notice').hidden=false;$('notice').textContent='Поза недостижима. Уменьшите шаг сдвига.'}
+   }
+   if(request.cam===cam&&(!config.cameraColor||m.color===$('color').checked)){
+       if(config.cameraColor)$('colorInfo').textContent=m.color?'С коррекцией · '+(cam==='grid'?'4 профиля':cams[cam]):'Исходный цвет Isaac'
+       for(const [k,tag] of images){
+          const cell=$('view'+k);cell.querySelector('img').replaceWith(tag)
+          cell.querySelector('span').textContent=tag.naturalWidth+' × '+tag.naturalHeight
+       }
+       $('statusbar').hidden=true;viewed=id;seenAt=Date.now()
+       $('wall').dataset.frame=String(id)
+       $('speed').textContent='Рендер '+Math.round(m.draw_ms/m.passes)+' мс × '+m.passes+' · Отклик '+Math.round(performance.now()-start)+' мс'
+       $('speed').title='Среднее время одного комплекта из четырёх камер на сервере. После остановки показан третий комплект. Отклик включает передачу и декодирование JPEG.'
+       $('tcp').textContent=m.tcp.map((x,i)=>'XYZ'[i]+' '+Math.round(x)).join('  ')+' мм'
+       $('telemetry').textContent='Захват '+String(m.gap).replace('.',',')+' мм · 9 панелей · RTX Speed · гибрид'
+   }
+   reconnects=0;stat('Симуляция · RTX 5090')
+ }catch(e){offline()}
+ finally{busy=false;if(pending&&!failed)pump()}
+}
+let reconnects=0,retryTimer
+function restartIfVisible(){
+  if(!failed||document.hidden||reconnects>=1)return
+  reconnects++; clearTimeout(retryTimer)
+  $('retry').click()
+}
+function offline(){
+ failed=true;init=false;xyz=false;pending=null;clearTimeout(settle);block(true)
+ stat('Нет связи с рендером','bad')
+ $('statusbar').hidden=false;$('wait').textContent='Нет связи с RTX 5090. Если туннель закрыт, откройте Arm.command.'
+ $('retry').hidden=false
+ clearTimeout(retryTimer)
+ if(!reconnects)retryTimer=setTimeout(restartIfVisible,1250)
+}
+async function connect(){
+ try{
+    const resp=await fetch('/info',{headers}),obj=await resp.json()
+    if(obj.error)return offline()
+    if(!obj.ready){setTimeout(connect,1200);return}
+    config=obj;$('colorbar').hidden=!obj.cameraColor;$('upgrade').hidden=!!obj.cameraColor;init=true;failed=false;block(false)
+    if(obj.review && !$('roomSet')){
+       const g=document.createElement('optgroup');g.id='roomSet';g.label='Обзор комнаты с запястья'
+       const arr=['Колонна и перегородка','Вывеска','Радиатор','Потолок у окна','Потолок и дальние столы']
+       arr.forEach((t,i)=>{const v=document.createElement('option');v.value='room-'+i;v.textContent=t;g.append(v)})
+       $('preset').insertBefore(g,$('preset').querySelector('[value=custom]'))
+    }
+    if(q.length){sync();queue(false)}
+    else anchor()
+ }catch(e){offline()}
+}
+$('retry').onclick=async()=>{
+ clearTimeout(retryTimer);reconnects=1
+ stat('Восстановление связи','')
+ $('retry').hidden=true;$('wait').textContent=q.length?'Восстанавливаю соединение и позу руки…':'Подключаюсь к сцене…'
+ try{await fetch('/restart',{method:'POST',headers});await connect()}catch(e){offline()}
+}
+setInterval(async()=>{if(init&&!document.hidden)try{const c=await (await fetch('/info',{headers})).json();if(!c.ready)offline()}catch(e){offline()}},60000)
+window.addEventListener('hashchange',()=>{if(init)anchor()})
+document.addEventListener('visibilitychange',restartIfVisible)
+setup();connect()
+</script></body></html>
+
+
+
+

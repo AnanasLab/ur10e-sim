@@ -1,0 +1,82 @@
+{
+  "archive": "/Users/user/Documents/Codex/2026-12-09/new-chat-5/outputs/PhysicalIsaac/PhysicalChess.zip",
+  "sha256": "45eeb0b74dbb6da8a7f08eab682388fa3fc4e53de32e5ce80a9ecadbb8aca906",
+  "members": {
+    "camera-model.json": {
+      "sha256": "54eb5791a03b496f54cf0e18833e1e46b395a00194f63cc265238f642f1035e0",
+      "atlas": true
+    },
+    "verification.json": {
+      "sha256": "bdf5b291f4759c7cd4bddf43effdd8b30bf2d8177c1bcc9ecad7afa711a81b13",
+      "atlas": true
+    },
+    "lighting.json": {
+      "sha256": "0fb2f00416495137c459d1c9cf99b309ba55228cbe5fc445fdc63e5e265c4992",
+      "atlas": true
+    },
+    "cameras.json": {
+      "sha256": "effc6cf30a458ec720d25b692405c071838a263d6b8686cff611ca7764df1ba7",
+      "atlas": true
+    },
+    "curves.json": {
+      "sha256": "a067cbcdd4f7decdf99b2339451472e87afefd7697c190e7fc65eb0a07a5b497",
+      "atlas": true
+    },
+    "textures/ch_display.png": {
+      "sha256": "4dc0c94395c36caaf2f96b1bc13f0d2ec318da87879ce7d6ec33725c804842c8",
+      "atlas": true
+    },
+    "textures/Veneer.png": {
+      "sha256": "2c41bfd13790ae9d57fdc471f5802700046ac1b1afc99bd5bb3d3fb520e50338",
+      "atlas": true
+    },
+    "textures/Floor.png": {
+      "sha256": "40d730ddb4170d46f48d55a57616db2fbdcb4a7c72244785775ee98ce3e2f980",
+      "atlas": true
+    },
+    "textures/color_353535.hdr": {
+      "sha256": "2828251938cb0c5a47c1a1038335e89d56074cb41883da11a277a80cd78dfeb4",
+      "atlas": true
+    },
+    "textures/East.png": {
+      "sha256": "d63317f0a84f594e545a5d39c31c7cc560d9db8803b5e59518d755f5691223af",
+      "atlas": true
+    },
+    "textures/Back.png": {
+      "sha256": "2225387f4924e741ae303de96210aa803e4a29e3d2fe3319f6cce5dded91894f",
+      "atlas": true
+    },
+    "PhysicalChess.usdc": {
+      "sha256": "d2d12dc363a924b5b62475127fbca0aa4deb158579f851a0d2a16217928f2ac1",
+      "atlas": true
+    },
+    "response.py": {
+      "sha256": "fb5e89613248d309fea50563447431021a122abc1780e418944ae6dec227af7a",
+      "atlas": true
+    },
+    "observe.py": {
+      "sha256": "60cb7463a15697ecae54b22c7f63aaf260593254b5f39e409212c64f88b5c31d",
+      "atlas": true
+    },
+    "rgb.cpp": {
+      "sha256": "1170cf296b8753c56129c0ec7bdf8cb5fff8254a0f396ecfbcc10d19d96007c1",
+      "atlas": true
+    },
+    "README.md": {
+      "sha256": "7c424cba493214470997b6a355539dd52229c2cc6e15cb4f5165cc45a8427b10",
+      "atlas": true
+    },
+    "blender-source.json": {
+      "sha256": "3b3062c439cacddcb7d89f88233050445f8b00cd707abf3e60bc0ca5c3022d6d",
+      "atlas": true
+    },
+    "panels.json": {
+      "sha256": "1ccdca9b4bb67bca1a3eee75440c2e556a0fd63e4a3c2d0aaedd20bb731cc6b8",
+      "atlas": true
+    },
+    "board-tone.json": {
+      "sha256": "c86714c1e31360d41d93474d09969a6323cc4019e054fed3de166e6b6669aa32",
+      "atlas": true
+    }
+  }
+}

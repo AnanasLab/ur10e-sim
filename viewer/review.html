@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorbonne — журнал освещения</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e31;--sec:#54696b;--green:#006757;--line:#d6deda;--wash:#e0f1e9;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+body{margin:0;background:#f4f4f0;color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--green);text-underline-offset:3px}
+main,.bar{max-width:1380px;margin:auto;padding:0 3%}
+header{background:var(--ink);color:#eaf0ee}
+header a{color:inherit;text-decoration:none}
+.bar,.row,.jump,.nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.bar{padding-block:14px;font-size:14px}
+.bar strong{font:600 19px/1.3 var(--mono)}
+h1{font-size:clamp(34px,4vw,48px);font-weight:640;letter-spacing:-.04em;margin:28px 0 10px;line-height:1.04}
+h2{font-size:22px;letter-spacing:-.03em;line-height:1.2;overflow-wrap:anywhere;margin:12px 0}
+p,figure{margin:0}.lede{max-width:1000px;color:var(--sec);font-size:16px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:21px 0 10px;align-items:center}
+.tools input[type=search]{flex:1;min-width:190px}
+button,input,select{background:white;border:1px solid var(--line);font:inherit;color:inherit;border-radius:8px;padding:8px 11px;font-size:14px;cursor:pointer}
+input[type=search]{cursor:text}
+input[type=checkbox]{accent-color:var(--green);width:16px;height:16px;margin:0}
+label{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:14px}
+button:hover,select:hover{border-color:var(--green)}
+:focus-visible{outline:2px solid #009c80;outline-offset:2px}
+.jump{justify-content:flex-start;gap:7px}.jump button{border:0;padding:4px 8px;color:var(--green);background:#e2ebe6;font-size:13px;font-weight:520}
+.jump small{font-size:13px;color:var(--sec)}
+.grid{display:grid;grid-template-columns:minmax(320px, .75fr) minmax(0,1.25fr);gap:17px;margin:20px auto}
+.panel{padding:18px;background:white;border-radius:15px;border:1px solid var(--line);min-width:0}
+.results{padding:0;align-self:start;overflow:hidden}
+#count{font-size:13px;padding:11px 16px;color:var(--sec)}
+#list{border-top:1px solid var(--line);overflow:auto;height:clamp(420px,65vh,735px);scrollbar-color:#b3c3bd transparent}
+#list button{width:100%;display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:7px;text-align:left;border-radius:0;padding:10px 12px;border:none;border-bottom:1px solid #e5e9e7}
+#list button:hover{background:#f1f5f2}
+#list button[aria-pressed=true]{background:var(--wash);box-shadow:inset 4px 0 0 var(--green)}
+#list button:focus-visible{outline-offset:-3px}
+#list button b,#list button small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#list button b{font-size:14px;font-weight:540}#list button small{font-size:12px;color:var(--sec);margin-top:3px}
+.id{font:13px var(--mono);color:var(--sec)}
+.mark{font-size:12px;padding:3px 8px;border-radius:5px;font-weight:600;background:#eff1f2;color:#59676d}
+.on{background:#c9f3dc;color:#065744}.off{background:#dce7f6;color:#1b5083}.unknown{background:#fff0d4;color:#854818}
+#evidence{margin:12px 0}
+#shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:15px}
+#shots img{display:block;width:100%;max-height:228px;object-fit:contain;background:#eef0ed;border-radius:6px}
+figcaption{font-size:12px;color:var(--sec);text-align:center;margin-top:3px}
+dl{display:grid;grid-template-columns:135px minmax(0,1fr);margin:0}
+dt,dd{margin:0;font-size:14px;padding-block:7px;border-top:1px solid #e0e6e3;overflow-wrap:anywhere}
+dt{color:var(--sec)}dd.code{font:12px/1.6 var(--mono)}
+#desc{font-size:14px;color:var(--sec);max-width:1120px;padding:0 0 32px}
+#desc p{margin:9px 0}
+.nav button{font-size:17px;padding:4px 10px;line-height:1.25}
+.nav span{font-size:13px;color:var(--sec)}
+button:disabled{opacity:.42}
+@media(max-width:850px){.grid{grid-template-columns:minmax(0,1fr);margin-block:14px}#list{height:188px}h1{margin-top:20px}.tools{margin-top:14px}.jump{gap:4px}#list button{padding:7px 10px}dl{grid-template-columns:117px minmax(0,1fr)}.panel:not(.results){padding:12px}dt,dd{font-size:13px}.bar{font-size:13px}#shots{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}}
+</style></head>
+<body>
+<header><div class="bar"><strong>Sorbonne</strong><a href="Sorbonne.html">← Сравнение рендера</a><a href="metrics/ledger.csv">Исходная таблица ↗</a></div></header>
+<main><h1>Свет в записях и на фото</h1>
+<p class="lede">В исходном атласе 154 пути к видео и 114 уникальных файлов. К каждому пути привязаны состояние LED, основание оценки, покрытый диапазон и контрольные метки. Выберите «Все материалы», чтобы увидеть дополнительные серии, фотографии и симуляции.</p>
+<div class="tools">
+<input type="search" id="query" aria-label="Поиск записи" placeholder="Имя, номер, путь, камера, признак или время">
+<select id="scope" aria-label="Набор"><option value="atlas">Видео атласа</option><option value="all">Все материалы</option><option value="video">Все видео</option><option value="image">Фотографии и графика</option><option value="problem">Повреждённые или пустые</option><option value="audio">Со звуком</option></select>
+<select id="light" aria-label="Состояние LED"><option value="">Любой свет</option><option value="on">LED вкл.</option><option value="off">LED выкл.</option><option value="unknown">Неизвестно</option><option value="n/a">Неприменимо</option></select>
+<label><input id="unique" type="checkbox">По хешу</label>
+<button id="reset">Сбросить</button>
+</div>
+<div class="jump"><small>Быстрый переход</small><button data-to="47">Обход без LED</button><button data-to="48">Включённые ленты</button><button data-to="90">000622</button><button data-to="106">001548</button><button data-to="0">Спорная серия</button><button data-to="152">Восстановлено</button><button data-to="907">Часы</button><button data-to="908">Фигуры</button></div>
+<div class="grid">
+<div class="panel results"><div id="count"></div><div id="list"></div></div>
+<article class="panel"><div class="row"><strong class="id" id="number"></strong><div class="nav"><button id="prev" aria-label="Предыдущая запись">←</button><span id="counter"></span><button id="next" aria-label="Следующая запись">→</button></div><div id="badge"></div></div>
+<h2 id="title"></h2><p id="evidence"></p><div id="shots"></div><dl id="detail"></dl></article>
+</div>
+<div id="desc">
+<p><strong>Как читать журнал.</strong> Приведены все пути, включая дубликаты с одинаковым SHA-256. Фильтр «По хешу» оставляет в результатах по одному представителю. В поле поиска можно указать номер в формате #48 или несколько слов. Показаны иллюстрации для навигации. Полный протокол и массивы по кадрам остаются на сервере.</p>
+<p>Для видео учтены все успешно декодированные кадры. Нативный визуальный просмотр был выборочным по времени. На серверных записях и при ошибке нативного чтения использован синхронизированный обзор на основе исходных времён. Метка via proxy указывает на такой просмотр. Звуковые фрагменты перечислены отдельно. Таймкоды восстановленных MPEG-4 приблизительные.</p>
+<p>Свет оценивался по видимым лентам, их отражениям, соседним ракурсам и изменению экспозиции. В серии #0–4 тестовые камеры дают противоречивые признаки. Для подгонки ни неизвестные, ни смешанные, ни повреждённые серии не использовались.</p>
+</div></main>
+<script>
+'use strict'
+const raw=/*EVIDENCE*/
+const rows=raw.records.map(v=>Object.fromEntries(raw.fields.map((k,i)=>[k,v[i]])))
+const $=k=>document.getElementById(k)
+const led={on:'Вкл.',off:'Выкл.',unknown:'Неясно','n/a':'—'}
+const conf={none:'нет данных',low:'низкая',medium:'средняя',high:'высокая','n/a':'неприменимо'}
+const value=(s,tag='span',cls='')=>{let e=document.createElement(tag);e.className=cls;e.textContent=s;return e}
+const mark=r=>value(led[r.LED],'span','mark '+r.LED)
+const name=r=>r.path.split('/').pop()
+const type=r=>r.medium==='video'?'видео':'изображение'
+let results=[],current='48'
+for(const r of rows)r.keys=Object.values(r).join(' ').toLowerCase()
+function select(id,scroll=true){
+ const p=results.findIndex(r=>r.id===id)
+ const r=results[p]
+ current=id
+ $('list').querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false')
+ $('counter').textContent=r?p+1+' / '+results.length:'0 / 0'
+ $('prev').disabled=p<=0;$('next').disabled=p<0||p>=results.length-1
+ $('shots').replaceChildren();$('detail').replaceChildren()
+ $('title').textContent=r?name(r):'Нет совпадений'
+ $('number').textContent=r?'#'+r.id+' · '+type(r):''
+ $('evidence').textContent=r?r.evidence:'Измените запрос или сбросьте фильтры.'
+ $('badge').replaceChildren()
+ if(!r)return
+ let node=$('file-'+id)
+ node.setAttribute('aria-pressed','true')
+ if(scroll){let area=$('list');area.scrollTop=node.offsetTop-area.firstElementChild.offsetTop-(area.clientHeight-node.offsetHeight)/2}
+ $('badge').append(mark(r))
+ for(const [t,url]of raw.images[r.group]||[]){
+    let f=document.createElement('figure'),im=document.createElement('img');im.src=url;im.alt='Обзор '+r.id;f.append(im)
+    if(t!=null)f.append(value((r.status.includes('recovered')?'≈ ':'')+String(t).replace('.',',')+' с','figcaption'))
+    $('shots').append(f)
+ }
+ const detail=(a,b,c)=>{if(b||b===0)$('detail').append(value(a,'dt'),value(b,'dd',c||''))}
+ detail('Тип',r.type+' · '+r.camera)
+ detail('Уверенность',conf[r.confidence]||r.confidence)
+ detail('Доступность',r.status==='ok'?'Декодировано':r.status==='zero frames'?'В потоке нет кадров':r.status)
+ if(r.medium==='video'){
+    const covered=r.coverage_pts!=='none'?r.coverage_pts.replace('..',' – ')+' с':'диапазон недоступен'
+    detail('Покрытие',r.frames+' кадр. · '+covered)
+    detail('Нативные отметки',r.native_pts_s)
+    detail('Звук, с',r.native_audio_s||'Нет звуковой дорожки')
+    detail('Проверено, с',r.check_pts_s)
+ }
+ detail('Совпадение',r.same_sha_id?'SHA-256 совпадает с #'+r.same_sha_id:'')
+ detail('Исходник',r.path,'code')
+ if(r.path!==r.server)detail('На сервере',r.server,'code')
+ detail('Проверка',r.review_dir,'code')
+ detail('SHA-256',r.sha256,'code')
+}
+function refresh(){
+ let scope=$('scope').value,led=$('light').value,uniq=$('unique').checked,tokens=$('query').value.trim().toLowerCase().split(/\s+/),groups=new Set()
+ results=rows.filter(r=>{
+    if(scope==='atlas'&&r.atlas!=='True'||scope==='audio'&&r.audio!=='1'||['video','image'].includes(scope)&&scope!==r.medium||scope==='problem'&&(r.status==='ok'||r.medium!=='video'))return false
+    if(led&&led!==r.LED)return false
+    if(!tokens.every(t=>/^#\d+$/.test(t)?r.id===t.slice(1):r.keys.includes(t)))return false
+    if(uniq&&groups.has(r.group))return false
+    groups.add(r.group);return true
+ })
+ $('count').textContent='Найдено '+results.length+' · по содержимому '+groups.size
+ let list=document.createDocumentFragment()
+ for(const r of results){
+   let b=document.createElement('button');b.id='file-'+r.id;b.dataset.id=r.id;b.type='button'
+   let a=document.createElement('span')
+   a.append(value(name(r),'b'),value(r.camera+' · '+(r.status==='zero frames'?'нет кадров':r.type),'small'))
+   b.append(value('#'+r.id,'span','id'),a,mark(r));list.append(b)
+ }
+ $('list').replaceChildren(list)
+ select(results.some(q=>q.id===current)?current:results[0]?.id)
+}
+function jump(id){
+ $('query').value='';$('scope').value=+id<154?'atlas':'all';$('light').value='';$('unique').checked=false;current=id;refresh()
+}
+$('scope').onchange=$('light').onchange=$('unique').onchange=refresh
+$('query').oninput=refresh
+$('list').onclick=e=>{let b=e.target.closest('button');if(b)select(b.dataset.id,false)}
+$('reset').onclick=()=>jump('48')
+document.querySelector('.jump').onclick=e=>{if(e.target.dataset.to)jump(e.target.dataset.to)}
+for(let [n,v]of [['prev',-1],['next',1]])$(n).onclick=()=>{let r=results[results.findIndex(q=>q.id===current)+v];if(r)select(r.id)}
+const hash=location.hash.slice(1);jump(rows.some(r=>r.id===hash)?hash:'48')
+</script></body></html>

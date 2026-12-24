@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "source": "/home/robot/chess-play/runs",
+  "development": [
+    "real-20261212-204054-1477902"
+  ],
+  "validation": [
+    "real-20261212-200814-1407057",
+    "real-20261212-201620-1415031",
+    "real-20261212-202435-1426482"
+  ],
+  "snapshot": 0,
+  "expected_sides": [
+    "right",
+    "left"
+  ],
+  "size": [
+    1280,
+    800
+  ],
+  "primary_led": true,
+  "also_test_led": false,
+  "wing_px": 107,
+  "anchors": "Existing physical scene alignment from 000622. Use measured B, C, estimated board pieces and logged view_q. Opening comes from wrist only. Keep the 32 on-board pieces. Do not select or fit by side image quality.",
+  "metrics": "Per-view mean absolute RGB error at full scale, common centre, outer columns and projected board outline. Canny F1 on board with 3 px tolerance. Mean over the 6 validation frames, separately for both fixed LED settings. No model selection or re-fitting."
+}

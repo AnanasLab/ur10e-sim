@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorbonne — стенд, камеры и физика</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#f4f4f0;--paper:#fff;--ink:#182d31;--sec:#536469;--lines:#d6deda;--green:#006757;--wash:#e0f1e9;--orange:#a84b18;--blue:#2456a1;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,input,select{font:inherit;color:inherit;cursor:pointer;min-width:0}
+button,select{background:var(--paper);border:1px solid var(--lines);border-radius:8px;padding:8px 13px;font-size:14px;line-height:1.28}
+button:hover,select:hover{border-color:var(--green)}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #009783;outline-offset:3px}input{accent-color:var(--green)}
+[hidden]{display:none!important}
+main,header>div,footer>div{max-width:1260px;margin:auto;padding-inline:3.35%}
+header{background:#152e32;color:white}
+header>div,nav,.line,.tools,.group,.summ{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header>div{padding-block:14px}
+.brand{font:600 19px/1.3 var(--mono);letter-spacing:-.04em;display:inline-flex;align-items:center;gap:10px}
+.brand svg{height:26px;width:28px}
+nav{gap:22px;font-size:13px;font-weight:500}nav a{color:#e6eeed;text-decoration:none}nav a:hover{text-decoration:underline}
+section{margin-block:37px 52px;scroll-margin-top:12px}
+h1,h2,h3,p,figure,dl{margin:0}
+h1,h2{letter-spacing:-.047em;line-height:1.07;font-weight:650;text-wrap:balance}
+h1{font-size:clamp(34px,4.1vw,55px)}h2{font-size:clamp(28px,3vw,39px);margin-bottom:13px}
+h3{font-size:19px;line-height:1.22;letter-spacing:-.022em;margin:0 0 11px}
+.over{display:flex;align-items:center;gap:10px;margin-bottom:12px;color:var(--green);font:550 12px/1.4 var(--mono);letter-spacing:.085em;text-transform:uppercase}
+.over:before{content:"";height:2px;width:22px;background:currentColor}
+.lede{margin:12px 0 19px;max-width:895px;font-size:17px;color:#425459}
+.kicker,.sub,figcaption,.note,small,.side,summary{font-size:14px;color:var(--sec)}.note{margin-top:11px;max-width:96ch}strong{font-weight:620}
+.panel{padding:21px;border-radius:15px;background:var(--paper);border:1px solid var(--lines);overflow:hidden}
+.grid,.twins{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(255px,1fr);gap:22px;align-items:start}
+.twins{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.group{gap:5px;justify-content:flex-start}.tools{margin-bottom:13px;gap:8px}
+label.switch{display:inline-flex;align-items:center;gap:7px;cursor:pointer;font-size:14px}
+input[type=checkbox]{width:17px;height:17px;margin:0}
+#frame{position:relative;overflow:hidden;border-radius:9px;user-select:none;isolation:isolate;background:#243138;aspect-ratio:16/9}
+#frame>img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0;pointer-events:none}
+#frame #capture{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.tag{position:absolute;background:rgba(13,31,34,.87);color:white;top:11px;padding:5px 9px;border-radius:6px;max-width:48%;font-size:13px;line-height:1.25}
+#frame .l{left:11px}#frame .r{right:11px}
+#split{position:absolute;left:var(--x);height:100%;width:2px;background:#fff;top:0;box-shadow:0 0 5px #112625aa;pointer-events:none;transform:translateX(-1px)}
+#split:after{content:"‹  ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:var(--ink);background:white;box-shadow:0 0 14px #0005;font-size:24px;line-height:36px;width:36px;text-align:center;border-radius:50%;letter-spacing:-.05em}
+#balance{position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;opacity:0;margin:0;padding:0;touch-action:pan-y}
+#frame:focus-within{outline:3px solid var(--green);outline-offset:3px}
+.summ{font-size:13px;gap:6px;margin-top:8px;color:var(--sec)}
+#menu{display:grid;gap:6px}
+#menu button{display:flex;justify-content:space-between;gap:9px;text-align:left;align-items:center;padding:10px 12px}
+#menu strong{font:600 15px/1.35 var(--mono)}
+#menu small{display:block;color:var(--sec);font-size:12px;margin-top:1px}
+#menu button[aria-pressed=true] small{color:#bbe9d7}#menu button[aria-pressed=true] .pass{color:#80edc8}
+#menu button .ms{font-size:14px;white-space:nowrap} .pass{color:var(--green)} .fail{color:var(--orange)}
+#menuHead{font-size:13px;margin:9px 3px 12px;color:var(--sec)}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:13px;padding-top:13px;border-top:1px solid var(--lines)}
+#stats dt{font-size:13px;color:var(--sec)}#stats dd{margin:2px 0;font-size:21px;line-height:1.35;letter-spacing:-.035em;font-weight:580}
+.panel p+p,details p+p{margin-top:10px}
+.link{display:inline-block;margin-top:14px;font-weight:550}
+.wide{display:block;border-radius:9px;width:100%;height:auto;background:var(--lines)}
+figcaption{margin-top:9px}
+.tab{overflow:auto;max-height:590px;margin:8px -3px 0;scrollbar-color:#abbab6 transparent;overscroll-behavior-x:contain}
+table{width:100%;text-align:right;font-size:14px;white-space:nowrap;border-spacing:0;border-collapse:separate}
+th,td{border-bottom:1px solid #e6ebe8;padding:9px 10px}
+th:first-child,td:first-child{position:sticky;left:0;text-align:left;background:var(--paper)}
+th{font-size:12px;color:#425459;font-weight:550;background:#edf2f0;position:sticky;top:0;z-index:2;vertical-align:bottom}
+th:first-child{z-index:3;background:#edf2f0}td:first-child{font-family:var(--mono)}
+th button{border:0;padding:0;background:none;font-size:12px;font-weight:550}
+th button.chosen{color:var(--green);font-weight:700}
+td.hot,td.cold{font-weight:550;color:var(--green);background:#effaf4}td.cold{color:var(--orange);background:#fff6ee}
+tbody tr:hover td{background:#edf5f2}
+#benchRows tr.hov td{background:#dcf4ea}
+summary{cursor:pointer;color:var(--green);font-weight:620}details{margin-top:13px}
+details[open] summary{margin-bottom:11px}
+.code,code{font: .92em/1.55 var(--mono)}code{overflow-wrap:anywhere}
+pre{margin:13px 0 8px;padding:17px 19px;color:#f8fffd;background:var(--ink);overflow:auto;border-radius:10px;font:14px/1.75 var(--mono)}
+pre code{font:inherit}
+#plot,#motionChart{width:100%;display:block;touch-action:pan-y}
+#plot{height:244px}#motionChart{height:210px}
+#tip{min-height:26px;color:var(--green);font-size:14px;margin:1px 5px}
+.chip{display:inline-block;padding:2px 8px;background:var(--wash);color:var(--green);border-radius:5px;font-weight:600;font-size:13px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--sec);margin:7px 0 0}
+.legend span:before{content:"";display:inline-block;width:16px;height:3px;background:var(--c);vertical-align:middle;margin-right:5px}
+.divider{height:1px;background:var(--lines);margin-block:22px}
+p+ul{margin-top:10px}ul{padding:0 0 0 19px;margin:0}li{margin:0 0 8px}li:last-child{margin-bottom:0}
+#credits{margin:18px 0 26px}
+footer{padding-block:20px;background:#e6ebe6;color:var(--sec);font-size:14px}
+footer a{color:inherit}
+@media(min-width:1450px){main,header>div,footer>div{padding-inline:30px}}
+@media(max-width:980px){#stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:minmax(0,1.9fr) minmax(240px,1fr)}.panel{padding:16px}.tools{align-items:flex-start}.group button{font-size:13px;padding:7px 10px}}
+@media(max-width:810px){.grid,.twins{grid-template-columns:1fr;gap:16px}#menu{grid-template-columns:repeat(2,minmax(0,1fr))}#stats{grid-template-columns:repeat(4,1fr)}#menuHead{margin-top:0}section{margin:28px 0 39px}nav{gap:12px;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;padding-bottom:4px}nav a{font-size:13px}header>div{gap:9px}#stats dd{font-size:19px}}
+@media(max-width:540px){main,header>div,footer>div{padding-inline:14px}.panel{padding:12px;border-radius:12px}.lede{font-size:15px}.group{gap:4px}#cams{display:grid;grid-template-columns:repeat(4,1fr);width:100%}#cams button{padding:7px 4px}#stats{grid-template-columns:repeat(2,1fr);gap:6px}#stats dd{font-size:18px}.tag{top:7px;font-size:12px}#menu button{padding:8px 9px;display:block}#menu small{font-size:11px}#menu button .ms{display:block;margin-top:4px;font-size:13px}#menu strong{font-size:14px}.note,.summ,figcaption{font-size:13px}#plot{height:225px}.kicker{font-size:13px}#menuHead{margin-bottom:7px}.line{gap:7px}.over{font-size:11px}pre{padding:13px;font-size:12px}.twins{gap:13px}section{margin:23px 0 34px}}
+@media print{header nav,button:not([aria-pressed=true]),summary,#tip{display:none!important}.tab{max-height:none;overflow:visible}table{font-size:9px}#menu button{display:flex!important}.grid{grid-template-columns:2fr 1fr}.panel{break-inside:avoid}*{print-color-adjust:exact}body{font-size:12px}}
+</style></head>
+<body><header><div>
+<span class="brand"><svg viewBox="0 0 30 28" aria-hidden="true"><path d="M1 7 15 1 29 7 15 13ZM1 13l14 6 14-6M1 19l14 6 14-6" fill="none" stroke="#92ebc9" stroke-width="2.4" stroke-linejoin="round"/></svg>Sorbonne</span>
+<nav><a href="#view">Сравнение</a><a href="#base">Стенд</a><a href="#bench">Скорость</a><a href="#light">Свет</a><a href="#start">Запуск</a></nav>
+</div></header>
+<main>
+<section id="view">
+<div class="over">Isaac Sim + MuJoCo &nbsp; / &nbsp; RTX 5090</div>
+<h1>Четыре камеры одного стенда</h1>
+<p class="lede">Слева — запись партии 003656, справа — та же поза в симуляции. Перетащите границу, переключите камеру или сравните исходный RGB с кадром, который получает агент.</p>
+<div class="panel grid">
+<div>
+<div class="tools"><div id="cams" class="group" aria-label="Камера"></div>
+<label class="switch"><input type="checkbox" id="raw">Сырой RGB</label></div>
+<div id="frame" style="--x:47%">
+<img id="sim" alt="Рендер выбранного режима"><img id="capture" alt="Кадр из реальной записи">
+<span class="tag l">Запись</span><span id="label" class="tag r"></span><div id="split"></div>
+<input type="range" min="0" max="1000" value="470" id="balance" aria-label="Доля записи в сравнении">
+</div>
+<div class="summ"><span id="stamp"></span><span>0,60 с · LED вкл. · 8 × 8</span></div>
+<dl id="stats"></dl>
+</div>
+<div><div class="line" id="menuHead"><strong>Режим</strong><span>p95 шага, мс</span></div><div id="menu"></div>
+<p class="note">Зелёным отмечен p95 до 66,7 мс. Это время полного шага с физикой и четырьмя RGB на CPU. Переключатель меняет только превью.</p></div>
+</div>
+<p class="note">Метрики рассчитаны на исходных массивах, превью сжаты. Поза восстановлена по плану и движению в записи. Боковые камеры пишут реже 15 Гц, возможен сдвиг времени. <a href="#sync">Подробности синхронизации</a>.</p>
+<p><a class="link" href="preview/motion.mp4">Открыть движение в четырёх ракурсах ↗</a> · 18 секунд, замедлено вчетверо · <a href="preview/live.mp4">Быстрые режимы RTX</a></p>
+</section>
+<section id="base"><div class="over">01 &nbsp; / &nbsp; Геометрия и контакт</div>
+<h2>Стенд без шахмат</h2>
+<p class="lede">В пустой сцене остаются поверхность, стенки, крепёж и четыре камеры. Можно вернуть робота, разместить свои предметы и определить награду в отдельном классе задачи.</p>
+<div class="twins">
+<figure class="panel">
+<div class="tools">
+<div class="group" id="layout"><button data-layout="empty">Пусто</button><button data-layout="drop">Куб и шар</button></div>
+<select id="native" aria-label="Штатный рендер"><option value="isaac">Isaac RTX</option><option value="mujoco">MuJoCo</option></select>
+<select id="nativeCam" aria-label="Ракурс объектов"><option value="right">Справа</option><option value="wrist">Запястье</option></select>
+</div>
+<img class="wide" id="stand" alt="Выгруженная сцена без шахмат">
+<figcaption id="standLabel"></figcaption>
+</figure>
+<div class="panel">
+<h3>Границы по касаниям гриппера</h3>
+<p>В схеме 36 записанных поз и 12 дополнительных оценок нижней границы, выведенных из геометрии. Нижний проём модели составляет <strong>1 309 × 550 мм</strong>. На высоте 205,9 мм он расширяется до 1 379 × 620 мм. Выступы и зазоры учитывает функция <code>workspace()</code>.</p>
+<p>На длинной стенке две разные поверхности. Матовый акрил толщиной 7 мм имеет вырез, через него видна прозрачная накладка 4,5 мм. На каждой длинной стороне эта накладка участвует и в рендере, и в контактах.</p>
+<p><strong>Точность ±3 мм подтверждается не везде.</strong> В допуск попали 12 из 13 касаний плоскости и 2 из 7 прямых боковых. Сдвиг сторон, улучшающий боковые касания, ухудшает проверку верхних кромок.</p>
+<a class="link" href="contacts.html">Открыть поперечные сечения и 48 измерений ↗</a>
+</div></div>
+<div class="twins" style="margin-top:18px">
+<div><h3>Проверки в каждом движке</h3>
+<ul><li>Падение куба с одинаковыми начальными условиями. Максимальное расхождение траекторий за первые 10 отсчётов — 0,57 мм.</li>
+<li>Контакт зарегистрирован внутри 386 из 386 выпуклых частей. Пройдены 38 проб на отверстия, вырезы и опорные поверхности, 216 на рабочую зону и 138 на корпус и клавиши часов.</li>
+<li>Из 48 поз подушечек 41 лежит за пределами пограничной полосы ±0,8 мм. Для всех 41 прогноз зазора совпал с фактом контакта.</li></ul></div>
+<div><h3>Когда выбирать 960 Гц</h3>
+<p>При 240 Гц шар радиусом 3 мм со скоростью 2,1 м/с пролетает до 8,75 мм за подшаг. В серии с разными начальными зазорами и углами он прошёл насквозь в 360 из 2 160 проб MuJoCo и 288 из 2 160 проб PhysX. При 480 Гц полных пролётов не было, но центр мог зайти в стенку.</p>
+<p class="note">Для мелких предметов выбирайте <code>physics_hz=960</code> и <code>quality="studio"</code>. На 3 672 траекториях каждого решателя центр не пересёк внутреннюю плоскость. На контрольном движении p95 полного шага составил 37,9 и 55,3 мс в MuJoCo и Isaac соответственно. Набор испытаний ограничен радиусами 3–13 мм и скоростями до 2,1 м/с. <a href="metrics/phase-grid.csv">Все шесть частот</a>.</p></div></div>
+</section>
+<section id="bench"><div class="over">02 &nbsp; / &nbsp; Производительность</div>
+<h2>Сколько стоит один комплект RGB</h2>
+<p class="lede">Для повседневных прогонов используйте <strong>studio</strong>. При необходимости штатной трассировки в Isaac начните с <strong>rtx-speed</strong>. Для покадровой проверки отражений есть внешний Cycles.</p>
+<div class="panel">
+<div class="tools">
+<div class="group" id="engine"><button data-engine="isaac">Isaac Sim</button><button data-engine="mujoco">MuJoCo</button></div>
+<div class="group" id="kind"><button data-kind="motion">Движение</button><button data-kind="static">Покой</button></div>
+<label class="switch"><input id="budget" type="checkbox">Только p95 ≤ 66,7 мс</label>
+</div>
+<div class="line"><small>Ошибка RGB, ниже лучше</small><span class="chip">15 Гц · 66,7 мс</span></div>
+<canvas id="plot" aria-label="Связь ошибки и времени шага для выбранных режимов"></canvas>
+<p id="tip" aria-live="polite"></p>
+<div class="tab"><table id="benchTable"><thead id="benchHead"></thead><tbody id="benchRows"></tbody></table></div>
+<p class="note">Нажмите заголовок для сортировки. Время в мс. «RGB» — медиана получения четырёх кадров на CPU без физики. «Шаг» включает физику, обмен данными и наблюдение. «15 шагов» — медиана трёх последовательностей. «В срок» — число отдельных шагов до 66,7 мс из 45.</p>
+<details><summary>Как измерено качество и что означает ускорение</summary>
+<p>Сравниваются совпадающие позы 003656 с включённым светом. После прогрева для покоя оценены четыре изображения в одной позе, для движения — 15 × 4 кадра одной секунды. Числа усреднены с одинаковым весом камер. На скорости изображение не перерисовывается для повторных обращений в пределах одного шага.</p>
+<p>MAE — среднее абсолютное расхождение кодов RGB от 0 до 255. Меньше лучше. Δ к Cycles — разность MAE при тех же физике и движении. Ускорение — отношение времени Cycles к времени профиля за 15 шагов. Для SSIM и F1 кромок фигур лучше большие значения. F1 проверяет совпадение контуров в области фигур с допуском два пикселя. ΔE — цветовая разница CIE76 в клетках. Дополнительные столбцы показывают MAE на двух независимых партиях с включёнными LED и двух сдвинутых досках без LED.</p>
+<p>Камеры запястья 1280 × 720, плеча 1920 × 1080 и две боковые по 640 × 480. В draft, mj-low, rtx-live и rtx-low исходный буфер вдвое меньше по каждой оси. В наблюдении у всех профилей один размер. Стандартный шаг использует 16 подшагов по 1/240 с.</p>
+<p>В каждом режиме траектория проверена с выключенным рендером. Пороги по компонентам позы 2 × 10⁻⁶, скорости 2 × 10⁻⁵. Задержка проверена резким сдвигом камеры и движением контрольного шара. Замер не включает старт, запись PNG или передачу по SSH.</p>
+</details>
+</div>
+<div class="panel" style="margin-top:18px">
+<h3>Десять минут непрерывного движения</h3>
+<div class="tab"><table><thead><tr><th>Физика · профиль</th><th>p50, мс</th><th>p95, мс</th><th>Пик, мс</th><th>Шаги ≤ 66,7</th><th>Секунды ≤ 1 с</th><th>RSS, МиБ</th><th>Макс. сдвиг, мм</th></tr></thead><tbody id="long"></tbody></table></div>
+<p class="note">Один непрерывный прогон на строку после 60 шагов прогрева. Считались 9 000 комплектов и 600 неперекрывающихся интервалов по 15. Повторяется движение к доске и обратно. RSS суммирует процессы клиента и симуляции. Сдвиг измерен по покоящимся фигурам. В отдельном опыте «8 + 8» ограничено число потоков Kit в процессах PhysX и RTX. В основных опытах действует лимит 16 в каждом процессе Kit. Времена в столбце секунд суммируют 15 полных вызовов step. <a href="metrics/threads.csv">Сравнение лимитов</a>.</p>
+<div class="divider"></div>
+<h3>Что ускоряет GPU</h3>
+<p>Трассировка RTX во всех этих опытах уже идёт на видеокарте. Раздельно переключались физика и место получения обработанных изображений. Для одной сцены с 32 фигурами выгоднее оставлять PhysX на CPU, а коррекцию камер делать на GPU.</p>
+<div class="tab"><table><thead><tr><th>PhysX</th><th>Получатель</th><th>Физика, мс</th><th>RGB, мс</th><th>Шаг, мс</th><th>p95, мс</th><th>15 шагов, мс</th></tr></thead><tbody id="devices"></tbody></table></div>
+<p><strong>В итоговом rtx-speed</strong> коррекция уже идёт на CUDA. При движении руки физика и четыре кадра заняли 57,63 мс с выдачей RGB в NumPy и 54,17 мс с готовыми буферами внутри Kit. Медиана парной экономии составила 3,50 мс за шаг. Во всех шести парах по 15 шагов вариант с буферами на GPU был быстрее. <a href="metrics/endpoints.csv">Таблица замеров</a>.</p>
+<p class="note">Отдельный опыт на rtx-now, по 3 × 15 шагов в движении. Строки CUDA заканчиваются синхронизацией буфера внутри процесса Kit. Копирование в пользовательский NumPy в них не входит. В основной таблице все режимы возвращают RGB на CPU. Для одного стенда выводы не переносятся автоматически на пакет сред.</p>
+</div>
+<p class="note">Сервер robot-lab · GeForce RTX 5090 32 ГБ · драйвер 570.195.03 · Ryzen 9 9950X · Ubuntu 24.04 · MuJoCo 4.1.0 · Isaac Sim 6.2.0-rc.14 · Blender 4.5.3.</p>
+</section>
+<section id="light">
+<div class="over">03 &nbsp; / &nbsp; Проверка света</div>
+<h2>Куда движется блик на лаке</h2>
+<p class="lede">Здесь доска сложена до 8 × 4. У неё своя высота, отдельная текстура и реальные позы плечевой камеры. На первых 123 кадрах подобрана обработка, на следующих 123 измерена ошибка.</p>
+<div class="panel">
+<div class="tools">
+<div class="group"><select id="gloss" aria-label="Рендер сложенной доски"><option>cycles</option><option>rtx</option><option>rtx-speed</option><option>studio</option><option>mj</option></select>
+<select id="coord" aria-label="Измерение блика"><option value="0">Центр X</option><option value="1">Центр Y</option><option value="2">Ширина X</option><option value="3">Ширина Y</option></select></div>
+<div class="legend"><span style="--c:#1c3135">Запись</span><span style="--c:#008771">Рендер</span></div></div>
+<canvas id="motionChart" aria-label="Положение и ширина блика по ходу движения"></canvas>
+<p id="motionText"></p>
+<div class="divider"></div>
+<div class="twins">
+<figure><img class="wide" id="foldReal" alt="Сложенная доска, запись"><figcaption>Запись с плеча</figcaption></figure>
+<figure><img class="wide" id="foldSim" alt="Рендер сложенной доски"><figcaption id="foldCap"></figcaption></figure>
+</div>
+<div class="group" id="foldIndex" style="margin-top:10px"><button data-index="123">Кадр 123</button><button data-index="182">Кадр 182</button><button data-index="239">Кадр 239</button></div>
+<p class="note">Центр и ширина рассчитаны по видимым участкам тёмных клеток после маскирования захвата и пешки. Ширина равна 2,355 σ взвешенного распределения. Это оценка по видимой части пятна. Эталон постоянной яркости по точкам доски даёт 4,11 пикселя ошибки центра и 9,16 мм ошибки перемещения на интервалах 36 с.</p>
+</div>
+<div class="twins" style="margin-top:22px">
+<div><h3>Какие записи использованы</h3>
+<p>Лампы и отклик камер настраивались раздельно по 000622 с выключенными LED и 002259 с включёнными. Серии 001548 и 003656 отложены заранее. Чистая текстура шпона общая. Блик зависит от положения камеры и источников света.</p>
+<p class="note">В атласе 154 пути и 114 уникальных видео. По 30 путям поток пуст. У двух повреждённых записей извлечено по 264 полных кадра без исходных меток времени. Без видимых доказательств состояние подсветки оставлено неопределённым.</p>
+<a class="link" href="LED.html">Открыть журнал просмотра и LED ↗</a> · <a href="metrics/ledger.csv">CSV</a>
+</div>
+<div id="sync"><h3>Временная привязка</h3>
+<p>В симуляторе все камеры относятся к одному целому тику. Реальные записи подобраны по ближайшему времени. По движению руки обнаружено запаздывание боковых потоков относительно меток, около 139 мс слева и 184 мс справа. В серверном сравнении есть отдельная поправка для диагностики.</p>
+<p class="note">Основные метрики рассчитаны без переноса кадров. Стороны названы по исправленным фотографиям Four. Углы для движения взяты из плана, привязанного к изображению. Это не синхронные энкодеры. В таймлапсе часть кинематики восстановлена.</p>
+</div></div>
+</section>
+<section id="start">
+<div class="over">04 &nbsp; / &nbsp; Работа на сервере</div>
+<h2>Одна задача на двух движках</h2>
+<p>В сеансе SSH на robot-lab выполните эти команды. Пример добавляет куб и считает успехом контакт с поверхностью на 10-м или последующем отсчёте.</p>
+<pre><code>cd /home/robot/sorbonne-sim
+.venv/bin/python -m examples.drop mujoco --quality studio
+.venv/bin/python -m examples.drop isaac --quality studio</code></pre>
+<p>Для просмотра всех режимов на Mac запустите соседний файл <strong>Compare.command</strong>. Он открывает локальную страницу через SSH. При закрытии процесса завершается и сервер сравнения. Эта страница и схема касаний работают без подключения.</p>
+<p class="note">Управление роботом здесь задаёт позы, предметы движутся под действием решателя. Жёсткость привода, деформацию стенок и физическое усилие захвата по этим данным подтвердить нельзя. У часов фиксируется положение клавиши. К реальному оборудованию среда не подключается.</p>
+<div class="group" id="credits"><a href="api.md">Python API</a> · <a href="install.md">Установка</a> · <a href="verification.md">Методика проверки</a> · <a href="metrics/speed-quality.csv">Скорость и качество</a> · <a href="metrics/latency.csv">Время по частям</a></div>
+</section>
+</main><footer><div class="line"><span>Sorbonne / robot-lab / декабрь 2026</span><a href="#view">К сравнению ↑</a></div></footer>
+<script>
+'use strict'
+const report=/*REPORT*/
+const $=id=>document.getElementById(id)
+const num=(x,n=1)=>Number.isFinite(x)?x.toLocaleString('ru-RU',{minimumFractionDigits:n,maximumFractionDigits:n}):'—'
+const which=(node,k,v)=>node.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[k]===String(v))))
+const buttons=(node,k,fn)=>node.addEventListener('click',event=>{let b=event.target.closest('button');if(b&&k in b.dataset)fn(b.dataset[k])})
+const names={wrist:'Запястье',shoulder_down:'Плечо',left:'Слева',right:'Справа'}
+const sizes={wrist:'1280 × 720',shoulder_down:'1920 × 1080',left:'640 × 480',right:'640 × 480'}
+const presets={mj:'MuJoCo · штатный',fast:'MuJoCo · OpenGL',studio:'MuJoCo · OpenGL','rtx-speed':'Isaac · RTX','rtx-still':'Isaac · RTX',cycles:'Isaac · внешний Cycles'}
+const en=x=>x==='mujoco'?'MuJoCo':'Isaac'
+let cam='wrist',mode='rtx-speed',layout='drop',engine='isaac',kind='motion',axis=0,index=182,sort='step_median_ms',order=1
+const src=(id,k)=>{if(!report.images[k])throw Error('Missing image '+k);$(id).src=report.images[k]}
+$('cams').innerHTML=Object.entries(names).map(([k,v])=>'<button data-cam="'+k+'">'+v+'</button>').join('')
+$('menu').innerHTML=report.menu.map(q=>'<button data-mode="'+q.mode+'"><span><strong>'+q.mode+'</strong><small>'+presets[q.mode]+'</small></span><span class="ms '+(q.time<=1000/15?'pass':'')+'">'+num(q.time)+'</span></button>').join('')
+if(!report.menu.some(v=>v.mode===mode))mode=report.menu[0].mode
+function show(){
+  which($('cams'),'cam',cam);which($('menu'),'mode',mode)
+  const raw=$('raw').checked
+  const side=['left','right'].includes(cam)
+  $('frame').style.aspectRatio=side?'4 / 3':'16 / 9'
+  src('sim',mode+(raw?'-raw-':'-')+cam);src('capture','real-'+cam)
+  $('label').textContent=mode+(raw?' · RGB':' · агент')
+  const s=report.shots[cam]
+  $('stamp').textContent=sizes[cam]+' · Δt записи '+(s.error_ms>0?'+':'')+num(s.error_ms)+' мс'
+  const r=report.menu.find(t=>t.mode===mode).per[cam]
+  const stats=raw?[['MAE сырого RGB',num(r.raw_mae,2)],['MAE после оптики',num(r.mae,2)],['До обработки','без LUT'],['Шаг записи','9 / 15']]:[['MAE всего кадра',num(r.mae,2)],['MAE без фона',num(r.fg_mae,2)],['SSIM',num(r.ssim,3)],['F1 фигур',num(r.piece_edge,3)]]
+  $('stats').innerHTML=stats.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+b+'</dd></div>').join('')
+  $('stats').title='Все области кроме комнаты, включая робота, доску и фигуры.'
+}
+buttons($('cams'),'cam',v=>{cam=v;show()})
+buttons($('menu'),'mode',v=>{mode=v;show()})
+$('balance').oninput=e=>{$('frame').style.setProperty('--x',e.target.value/10+'%')}
+$('raw').onchange=show
+function drop(){
+  let solver=$('native').value,k=$('nativeCam').value
+  which($('layout'),'layout',layout);src('stand',solver+'-'+layout+'-'+k)
+  $('standLabel').textContent=(solver==='isaac'?'USD · штатный RTX':'MJCF · штатный MuJoCo')+' · '+names[k].toLowerCase()+' · 240 подшагов · сырой RGB'
+}
+buttons($('layout'),'layout',v=>{layout=v;drop()})
+$('native').onchange=$('nativeCam').onchange=drop
+const dims=[
+ ['mode','Профиль'],['step_median_ms','Шаг'],['step_p95_ms','p95'],['cpu_rgb_median_ms','RGB'],['median_15_ms','15 шагов',0],['steps_under_66ms','В срок',0],['mae','MAE',2],['delta_mae_vs_cycles','Δ к Cycles',2],['speedup_over_cycles','Ускорение',1],
+ ['ssim','SSIM',3],['piece_edge','F1 фигур',3],['cell_de76','ΔE',2],['fg_mae','MAE без фона',2],['shadow_mae','Тени',2],['held-on_mae','LED вкл.',2],['shift-off_mae','Сдвиг выкл.',2],['renderer','Рендер']]
+let dots=[],records=[],picked=''
+function displayValue(r,k,n){
+ if(k==='renderer'||k==='mode')return r[k]
+ const v=r[k];if(!Number.isFinite(v))return '—'
+ return (k==='delta_mae_vs_cycles'&&v>0?'+':'')+num(v,n)+(k==='speedup_over_cycles'?'×':'')
+}
+function table(){
+  which($('engine'),'engine',engine);which($('kind'),'kind',kind)
+  records=report.rows.filter(t=>t.engine===engine&&t.kind===kind&&(!$('budget').checked||t.step_p95_ms<=1000/15))
+  records.sort((a,b)=>{if(typeof a[sort]==='string')return order*a[sort].localeCompare(b[sort]);return order*(a[sort]-b[sort])})
+  $('benchHead').innerHTML='<tr>'+dims.map(([k,d])=>'<th><button data-sort="'+k+'" class="'+(k===sort?'chosen':'')+'">'+d+(k===sort?(order===1?' ↑':' ↓'):'')+'</button></th>').join('')+'</tr>'
+  $('benchRows').innerHTML=records.map(t=>'<tr data-profile="'+t.mode+'" tabindex="0">'+dims.map(([k,d,n=1])=>'<td class="'+(k==='step_p95_ms'?(t[k]<=1000/15?'hot':'cold'):'')+'">'+displayValue(t,k,n)+'</td>').join('')+'</tr>').join('')
+  pick((records.find(r=>r.mode===(engine==='isaac'?'rtx-speed':'studio'))||records[0]||{}).mode)
+}
+buttons($('engine'),'engine',v=>{engine=v;table()});buttons($('kind'),'kind',v=>{kind=v;table()})
+$('budget').onchange=table
+buttons($('benchHead'),'sort',v=>{order=v===sort?-order:1;sort=v;table()})
+function pick(m){
+  picked=m
+  document.querySelectorAll('#benchRows tr').forEach(r=>r.classList.toggle('hov',r.dataset.profile===picked))
+  const t=records.find(r=>r.mode===m)
+  $('tip').textContent=t?[t.mode,t.renderer,num(t.step_median_ms)+' мс',num(t.sets_per_s)+' Гц','MAE '+num(t.mae,2)].join('  ·  '):'Нет результатов с этим фильтром'
+  scatter()
+}
+for(const ev of ['mouseover','focusin','click'])$('benchRows').addEventListener(ev,e=>{let r=e.target.closest('tr');if(r)pick(r.dataset.profile)})
+function graph(id){
+ const el=$(id),c=el.getContext('2d'),d=window.devicePixelRatio||1,w=el.clientWidth,h=el.clientHeight
+ el.width=w*d;el.height=h*d;c.scale(d,d);c.font='12px system-ui';c.textBaseline='middle'
+ let l=38,r=w-16,b=h-33,t=16
+ function line(x1,y1,x2,y2,c1='#dbe4e1',width=1){c.beginPath();c.strokeStyle=c1;c.lineWidth=width;c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke()}
+ function label(x,y,a,align='center',color='#506467'){c.textAlign=align;c.fillStyle=color;c.fillText(a,x,y)}
+ return {c,w,h,l,r,t,b,line,label}
+}
+function scatter(){
+ const {c,w,h,l,r,t,b,line,label}=graph('plot')
+ dots=[]
+ if(!records.length)return
+ const min=Math.floor(Math.min(...records.map(j=>j.mae)))-.5,max=Math.ceil(Math.max(...records.map(j=>j.mae)))+.5
+ const a=Math.log10(Math.min(7,...records.map(j=>j.step_median_ms*.8))),z=Math.log10(Math.max(100,...records.map(j=>j.step_median_ms*1.35)))
+ const X=x=>l+(r-l)*(Math.log10(x)-a)/(z-a),Y=y=>b-(b-t)*(y-min)/(max-min)
+ const target=X(1000/15)
+ c.fillStyle='#f0f9f4';c.fillRect(l,t,target-l,b-t)
+ for(let q=Math.ceil(min);q<=max;q+=Math.max(1,Math.ceil((max-min)/6))){line(l,Y(q),r,Y(q));label(l-9,Y(q),String(q),'right')}
+ let last=-100
+ for(const q of [10,20,40,100,200,500,1000,2000,5000,10000]){
+    const x=X(q)
+    if(x>l&&x<r-6&&x>last+44&&Math.abs(x-target)>25){label(x,b+12,num(q,0));last=x}
+ }
+ line(l,b,r,b,'#9baca8')
+ c.setLineDash([5,4]);line(target,t,target,b,'#008369');c.setLineDash([])
+ label(target,b+12,'66,7','center','#006757')
+ label((l+r)*.5,h-5,'Медиана шага, мс · логарифмическая шкала')
+ for(const v of records.slice().sort((i,j)=>(i.mode===picked)-(j.mode===picked))){
+    const x=X(v.step_median_ms),y=Y(v.mae),sel=v.mode===picked
+    const color=sel?'#142e32':v.step_p95_ms<=1000/15?'#00846a':'#b05a2a'
+    c.beginPath();c.arc(x,y,sel?6:5,0,Math.PI*2);c.fillStyle=color;c.fill();c.strokeStyle='white';c.lineWidth=1.3;c.stroke()
+    if(sel){let right=x>r-94;let dy=y>32?-14:15;label(x+(right?-6:6),y+dy,v.mode,right?'right':'left',color)}
+    dots.push({x,y,v})
+ }
+}
+function hover(e){
+ let {left,top}=$('plot').getBoundingClientRect(),x=e.clientX-left,y=e.clientY-top
+ let found=dots.map(q=>[Math.hypot(q.x-x,q.y-y),q]).sort((a,b)=>a[0]-b[0])[0]
+ if(found&&found[0]<27&&found[1].v.mode!==picked)pick(found[1].v.mode)
+}
+$('plot').onpointermove=$('plot').onclick=hover
+const row=x=>'<tr><td>'+x.join('</td><td>')+'</td></tr>'
+$('long').innerHTML=report.endurance.map(r=>row([en(r.engine)+' · '+r.mode+(r.variant==='standard'?'':' · '+r.thread_limit_physics+' + '+r.thread_limit_render),num(r.full_p50_ms),num(r.full_p95_ms),num(r.full_max_ms),num(r.steps_ok,0)+' / 9 000',r.groups_ok+' / 600',num(r.rss_first_mib,0)+' → '+num(r.rss_last_mib,0),r.max_shift_mm<.001?'< 0,001':num(r.max_shift_mm,4)])).join('')
+$('devices').innerHTML=report.gpu.filter(r=>r.kind==='motion').sort((a,b)=>a.endpoint.localeCompare(b.endpoint)||a.physics.localeCompare(b.physics)).map(r=>row([r.physics.toUpperCase(),{off:'без рендера',host:'CPU',cuda:'CUDA'}[r.endpoint]||r.endpoint,num(r.physics_p50_ms),r.endpoint==='off'?'—':num(r.ready_p50_ms),num(r.step_p50_ms),num(r.step_p95_ms),num(r.median_15_ms,0)])).join('')
+function gloss(){
+ const m=$('gloss').value
+ axis=Number($('coord').value)
+ const x=report.trail.real.map(o=>o[axis]),y=report.trail[m].map(o=>o[axis])
+ const {c,w,h,l,r,t,b,line,label}=graph('motionChart')
+ const min=Math.floor(Math.min(...x,...y)/5)*5-2,max=Math.ceil(Math.max(...x,...y)/5)*5+2
+ const X=i=>l+(r-l)*i/(x.length-1),Y=v=>b-(b-t)*(v-min)/(max-min)
+ const step=Math.ceil((max-min)/25)*5
+ for(let q=Math.ceil(min/step)*step;q<=max;q+=step){line(l,Y(q),r,Y(q));label(l-9,Y(q),String(q),'right')}
+ label(l-8,6,'мм','right')
+ for(let j=0;j<x.length;j+=w<490?30:15){label(X(j),b+15,num(report.time[j],0)+' с')}
+ line(X(index-123),t,X(index-123),b,'#b45621',1.5)
+ for(let p=0;p<2;p++){
+    let list=p?y:x;c.beginPath();c.strokeStyle=p?'#008771':'#1c3135';c.lineWidth=1.7
+    list.forEach((v,i)=>c.lineTo(X(i),Y(v)));c.stroke()
+ }
+ const q=report.highlight.find(k=>k.mode===m)
+ $('motionText').textContent='Ошибка центра '+num(q.center_mae_px,2)+' пикс. · перемещения за 36 с '+num(q.displacement_36s_mae_mm,2)+' мм · ширины X / Y '+num(q.width_x_mae_mm,2)+' / '+num(q.width_y_mae_mm,2)+' мм.'
+ which($('foldIndex'),'index',index)
+ src('foldReal','real-fold-'+index);src('foldSim',m+'-fold-'+index)
+ $('foldCap').textContent=m+' · '+num(report.time[index-123])+' с'
+}
+buttons($('foldIndex'),'index',v=>{index=Number(v);gloss()})
+$('gloss').onchange=$('coord').onchange=gloss
+window.addEventListener('resize',()=>{scatter();gloss()})
+show();drop();table();gloss()
+</script></body></html>

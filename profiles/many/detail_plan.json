@@ -1,0 +1,19 @@
+{
+  "source": "view_plan.json",
+  "kind": "Follow-up after the primary full-profile study. No scene changes or tuning.",
+  "profiles": [
+    "640x480",
+    "1280x800"
+  ],
+  "led": false,
+  "qualities": [
+    "studio",
+    "mj",
+    "rtx-speed",
+    "cycles"
+  ],
+  "protocol": "Render the four stored states with both D455 profiles and fixed visual settings. Use the same input states and compare only against the original high-resolution JPEGs. Use the first session for a diagnostic check, report equal-weight averages over the six other frames. Blur, pose, brightness, and color are not re-fitted.",
+  "resampling": "Map 640x480 with linear interpolation onto the 1280x800 sensor grid using u_small = 319.5 + .6*(u_full - 639.5) and v_small = 239.5 + .6*(v_full - 399.5). Evaluate only the area of the board and use central columns for full-scene error.",
+  "metrics": "Mean absolute RGB residual on the projected board and in the common centre. Canny F1 on the board, L2, 40/120, tolerances 1px and 3px. Negative control shifts the simulated board image by +16px on the horizontal axis before measuring F1 at 3px. No optimization by score.",
+  "control_shift_x": 16
+}

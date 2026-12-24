@@ -1,0 +1,8 @@
+{
+  "engine": "isaac",
+  "robot": false,
+  "chess": false,
+  "quality": "fast",
+  "objects": [],
+  "cameras": ["left", "right"]
+}

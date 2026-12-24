@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sorbonne · Геометрия по касаниям</title>
+<style>
+:root{color-scheme:light;--text:#142f36;--muted:#557076;--line:#cddad7;--green:#006654;--surface:#fff;--red:#a03c18}
+*{box-sizing:border-box}body{margin:0 auto;background:#f1f5f2;color:var(--text);font:15px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1516px;margin:auto;padding:21px clamp(15px,3vw,54px) 48px}a{color:var(--green)}header, .bar,.controls,.legend,footer,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;font-size:13px;font-weight:600}header strong{letter-spacing:.13em;color:var(--green);font-size:14px}header span{font-weight:400;color:var(--muted)}h1{font-size:clamp(28px,3vw,43px);font-weight:650;letter-spacing:-.046em;line-height:1.04;margin:23px 0 11px}h2{font-size:21px;letter-spacing:-.024em;font-weight:640;line-height:1.25;margin:0 0 13px}p{margin:0 0 12px}.lead{color:var(--muted);max-width:1040px;margin-bottom:20px}.caption,.small{font-size:13px;color:var(--muted)}.plate,.aside,.card,details{border-radius:16px;border:1px solid var(--line);background:var(--surface);min-width:0;overflow:hidden}.detail{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(350px,1fr);gap:14px}.plate{display:flex;flex-direction:column;background:#102e36;border-color:#102e36}.bar{justify-content:space-between;padding:15px 16px 9px;color:white;gap:9px}.bar .controls{gap:7px}.plate .small{color:#b4d2d3}.plate button,.plate select{border:1px solid #497278;color:#f5fff9;background:#193e46}.plate button[aria-pressed=true],.plate button:hover{background:#d6fff0;color:#0a372f}.plate .legend{border-top:1px solid #30545d;padding:10px 16px;color:#d0e3e3;font-size:13px}.legend>span,.legend>label{display:inline-flex;align-items:center;gap:6px}.legend label{cursor:pointer}input[type=checkbox]{accent-color:#00ab90;width:16px;height:16px}button,select{font:inherit;font-weight:550;font-size:13px;color:var(--text);border-radius:9px;padding:8px 11px;background:white;border:1px solid var(--line);cursor:pointer}select{max-width:100%}button:hover{background:#ecf6f1}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #58c0dd}#stage{position:relative;flex:1;min-height:345px;touch-action:none}canvas{display:block;width:100%;height:100%}#scene{position:absolute;inset:0;cursor:grab}#hint{position:absolute;bottom:10px;left:17px;font-size:12px;color:#b1ccce;pointer-events:none;max-width:92%}#scene:active{cursor:grabbing}.aside,.card{padding:18px 20px}.aside .controls{justify-content:space-between}.arrows{display:flex;gap:4px}.arrows button{padding:6px 11px;font-size:16px}.aside h2{margin:11px 0 4px}.big{font-size:30px;font-weight:650;letter-spacing:-.04em;line-height:1.18}.good{color:var(--green)}.warn{color:var(--red)}#detailLine{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}#section{height:166px;background:#f2f6f6;border-radius:11px;margin:12px 0 5px}#coords{line-height:1.65;font-size:13px;margin-top:8px}#role{margin:5px 0 0;min-height:37px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--d);border:1px solid #ffffff50}#photoNote{padding:0 16px 8px;display:none}.below{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:14px;margin:14px 0}table{border-collapse:collapse;font-size:14px;width:100%;white-space:nowrap}td,th{text-align:right;border-bottom:1px solid #e3ebe9;padding:7px 8px}th{font-size:12px;letter-spacing:.01em;color:var(--muted);font-weight:600}tr:last-child td{border-bottom:0}td:first-child,th:first-child{text-align:left;padding-left:0}.scroll{overflow:auto;max-height:430px}thead th{position:sticky;top:0;background:white;z-index:2}tbody tr.active{background:#e8f5f0}#records tr:hover{background:#eff7f5;cursor:pointer}td button{padding:2px 6px;border:0;background:transparent;color:var(--green);font-size:14px}#stats{margin:5px 0 10px}.frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.frames>div{border-left:3px solid #007864;padding-left:10px}.frames>div+div{border-color:#a5772b}.frames b{display:block;font-size:clamp(16px,1.5vw,25px);letter-spacing:-.04em;white-space:nowrap;margin:5px 0}.frames p{font-size:13px;line-height:1.45;color:var(--muted)}.card p:last-child{margin-bottom:0}.aside .legend{gap:11px;font-size:12px;color:var(--muted)}.row{justify-content:space-between}.group{margin-top:5px;flex:1;min-width:160px}.group select{width:100%}#numbers{display:flex;gap:4px;flex-wrap:wrap;padding:9px 0 0}#numbers button{padding:5px 6px;flex-grow:1}#numbers .sel{background:#006851;color:white}.lead b{color:#183d46}details{margin-top:14px;padding:14px 20px}summary{cursor:pointer;font-weight:650}summary+p{margin-top:12px}.formula{font-size:13px;overflow-wrap:anywhere;line-height:1.6}footer{margin-top:19px;justify-content:space-between}#opening{height:175px}
+@media(max-width:980px){.detail,.below{grid-template-columns:1fr}#stage{min-height:420px}.aside{display:grid;grid-template-columns:1fr 1fr;gap:12px}.aside>div{min-width:0}#section{height:194px;margin-top:0}}@media(max-width:640px){.aside{display:block}.aside,.card{padding:15px}.aside .controls{justify-content:flex-start}.bar,.bar .controls{gap:5px}.bar{padding:11px}.bar button,.bar select{padding:7px 8px;font-size:12px}.bar .small{display:none}#stage{min-height:283px}#hint{font-size:11px;left:11px;bottom:6px}.plate .legend{font-size:12px;gap:7px;padding:9px 12px}.frames{grid-template-columns:1fr;gap:11px}.frames b{font-size:21px}#section{margin-top:11px}td,th{padding:6px}header span{display:none}.controls{gap:6px}.small{font-size:12px}#stats{font-size:13px}.lead{line-height:1.4}}
+@media print{body{background:white}main{padding:0}.detail,.below{display:block}.plate,.aside,.card,details{break-inside:avoid;margin:10px 0}.scroll{max-height:none;overflow:visible}#stage{min-height:400px}#records{font-size:10px}#records td{padding:2px 4px}#numbers,#hint{display:none}}
+</style></head>
+<body><main>
+<header><div class="controls"><strong>SORBONNE</strong><span>Геометрия стенда · 10 декабря 2026</span></div><div class="controls"><a href="Sorbonne.html">К отчёту</a><a href="contacts.csv" download>Точки CSV ↓</a></div></header>
+<h1>Рабочая зона по касаниям</h1>
+<p class="lead">Для 36 положений робота точка опоры восстановлена из углов шести суставов. В интервал <b>±3 мм</b> попали 12 из 13 касаний стола и 2 из 7 боковых касаний. Выберите точку, чтобы увидеть сечение стенда в этом месте.</p>
+<div class="detail">
+<section class="plate"><div class="bar"><div class="controls"><button id="orb" aria-pressed="true">Объём</button><button id="top">Сверху</button><button id="front">Сбоку</button>
+<select aria-label="Проекция на фотографию" id="photo"><option value="">Фото Four</option><option value="wrist">Запястье</option><option value="shoulder_down">Плечо</option><option value="left">Левая</option><option value="right">Правая</option></select></div>
+<div class="controls"><button id="out" aria-label="Отдалить">−</button><button id="in" aria-label="Приблизить">＋</button><button id="home">Сброс</button></div></div>
+<div id="stage"><canvas id="scene" role="img" aria-label="Модель стенда с точками касаний по прямой кинематике"></canvas><div id="hint"></div></div>
+<div id="photoNote" class="small">Точки спроецированы в систему камеры по её калибровке. На фотографии другая поза робота. Перекрытия объектами не скрывают метки.</div>
+<div class="legend"><span><i class="dot" style="--d:#8bf1c4"></i>Стол</span><span><i class="dot" style="--d:#ffd484"></i>Стенка</span><span><i class="dot" style="--d:#add8ff"></i>Верхняя кромка</span><span><i class="dot" style="--d:#e7bcff"></i>Уголок</span><label><input id="fk" type="checkbox" checked>Контур по касаниям</label><label><input id="base" type="checkbox">12 возможных касаний</label></div>
+</section>
+<section class="aside"><div><div class="controls"><div class="group"><select id="choose" aria-label="Номер замера"></select></div><div class="arrows"><button aria-label="Предыдущий замер" id="prev">←</button><button aria-label="Следующий замер" id="next">→</button></div></div>
+<h2 id="part"></h2><div id="detailLine"><b class="big" id="value"></b><span id="what" class="caption"></span></div>
+<div class="small" id="role"></div><div id="coords"></div></div>
+<div><div id="section"><canvas id="cut" role="img" aria-label="Сечение в миллиметрах через восстановленную точку"></canvas></div>
+<div class="legend"><span><i class="dot" style="--d:#f0a849"></i>Губки</span><span><i class="dot" style="--d:#6c9599"></i>Матовый акрил</span><span><i class="dot" style="--d:#5acada"></i>Прозрачный</span></div>
+<div class="small" style="margin-top:6px">Срез через опорную точку. Контуры обеих губок показаны в проекции. Сетка 10 мм.</div></div></section>
+</div>
+<div id="numbers" aria-label="Быстрый выбор измерения"></div>
+<div class="below"><article class="card"><h2>Чистый проём у поверхности</h2>
+<div class="frames"><div><span class="caption">В симуляции</span><b>1 309,0 × 549,9 мм</b><p>На высоте 205,9 мм проём расширяется до 1 378,6 × 619,5 мм. Положение стенок согласовано с фотографиями.</p></div>
+<div><span class="caption">Расчёт по касаниям</span><b>1 318,5 × 553,1 мм</b><p>На высоте 204,6 мм получается 1 387,7 × 622,3 мм. Пунктир показывает этот вариант. Локальные уголки и крепёж дополнительно сужают проём.</p></div></div>
+<p class="small">На каждой длинной стороне прозрачная накладка 4,5 мм расположена перед матовым акрилом 7 мм. В середине за прозрачным слоем есть проём. Торцевые панели толщиной 7 мм остаются без накладок. Уклон от вертикали 9,59°.</p></article>
+<article class="card"><h2>Отклонения от геометрии модели</h2><div class="scroll"><table id="stats"><thead><tr><th>Группа</th><th>n</th><th>MAE</th><th>RMSE</th><th>Макс. |Δ|</th><th>≤ 3 мм</th></tr></thead><tbody></tbody></table></div>
+<p class="small">Всё в мм. У уголков измерено расстояние от кончика до ближайшей поверхности, у остальных групп — до соответствующей плоскости. В строке «Внизу» использованы повторно точки стола. Контакт со стенкой там лишь предполагается.</p></article></div>
+<section class="card"><div class="row"><h2>Проверка по каждому замеру</h2><select id="filter" aria-label="Группа"><option value="">Все группы</option><option value="floor">Стол</option><option value="side">Стенка</option><option value="mid">Верхняя кромка</option><option value="corner">Уголок</option><option value="bottom">Предполагаемые внизу</option></select></div>
+<div class="scroll"><table id="records"><thead><tr><th>№</th><th style="text-align:left">Поверхность</th><th>Группа</th><th>X</th><th>Y</th><th>Z</th><th>Отклонение</th><th>Зазор до меша</th><th>Ближайшая губка</th></tr></thead><tbody></tbody></table></div><p class="small" style="margin-top:11px">Координаты UR Base в мм. Зазор до меша получен между конечными телами ближайшей губки и детали. Отрицательный знак указывает на пересечение в жёсткой модели. Самый близкий участок может отличаться от опорной точки. На уголках в столбце отклонения приведено расстояние без знака.</p></section>
+<div class="below"><article class="card"><h2>Раскрытие Robotiq 2F-140</h2><canvas id="opening" role="img" aria-label="Зазор между губками в модели и по оптическим измерениям"></canvas>
+<p class="small">Линия показывает модель, точки — независимую проверку камерой. На 21 уверенном измерении MAE равна 0,49 мм, максимум 1,98 мм. Четыре оценки с низкой уверенностью отмечены пустыми кружками и исключены из этой статистики. При PRE ≥ 226 зазор в ненагруженной модели равен нулю.</p></article>
+<article class="card"><h2>Три подхода к каждому уголку</h2><div class="scroll"><table id="repeat"><thead><tr><th>Замеры</th><th>Средняя пара, мм</th><th>Диаметр, мм</th></tr></thead><tbody></tbody></table></div><p class="small" style="margin-top:10px">Диаметр — самое большое евклидово расстояние между тремя кончиками в UR Base. Оно включает разброс места касания по поверхности. Значение ±3 мм использовано как ориентир, без интерпретации в терминах доверительной вероятности.</p></article></div>
+<details><summary>Как получены координаты и два контура</summary>
+<p>Архив содержит 36 наборов <code>q_rad</code> без силы, положения губок или ручной подписи. Использована группировка <code>PanelAngle</code> из первой реконструкции. Разметка углов 1–12, плоскости стола 13–25, верхних кромок 26–29 и стенок 30–36 выведена из порядка записи и положения инструмента.</p>
+<p>Для каждого набора углов рассчитана прямая кинематика с параметрами конкретного манипулятора и калибровкой закрытых губок PRE 255. Для стола и стенок берётся крайняя опорная точка геометрии захвата по нормали. Для уголков и верхних кромок берётся самый низкий наружный кончик накладки. Четыре дистальных кончика совпадают с архивом <code>work/rounded/touch.npz</code> с погрешностью менее 0,000001 мм. Исходные углы и точки доступны в CSV.</p>
+<p>Модель сохраняет геометрию SceneAtlas с совместной калибровкой по кадрам и замерам. Нижний контур проведён по пересечению внутренних плоскостей со столом, верхний — на высоте уголков. Пунктир получен повторной оценкой только по прямым касаниям. Плоскость стола подобрана по 13 точкам ортогональной регрессией с пересчётом опорной точки, направление X — по средним триплетам уголков. Высота — медиана 16 верхних наблюдений с поправкой на ступеньку. При известном уклоне внешняя плоскость каждой стенки оценивается по верхнему и боковым касаниям. Проверка с исключением одного из 11 замеров дала RMSE 4,17 мм.</p>
+<p>Устранение накладки математически уменьшило бы RMSE четырёх боковых замеров на длинных стенках с 3,81 до 2,16 мм. Верхняя кромка, прозрачная центральная часть и съёмка противоречат такому изменению. Единственная поправка к смещению инструмента, подобранная по семи боковым касаниям, увеличила бы RMSE по столу с 2,37 до 9,47 мм. Податливость панелей под нажимом остаётся возможной причиной. Проверить её по углам суставов без силы и съёмки под нагрузкой нельзя.</p>
+</details>
+<details><summary>Можно ли совместить столешницу и уголки с допуском ±3 мм</summary>
+<p>Если меняются наклон и высота одной плоскости, 13 касаний рабочей поверхности можно уложить в 2,92 мм по нормали. Для 12 касаний верхушек уголков по отдельности лучшая максимальная ошибка около 3,95 мм. Для двух параллельных плоскостей со свободными высотами она составляет 4,09 мм. В расчёте для каждой позы заново выбиралась крайняя точка гриппера. Наклон менялся в пределах 1,5° по каждой оси. Даже при расширении до 3° нижняя граница остаётся 4,08 мм.</p>
+<p>Это проверка модели контакта с плоской вершиной. Реальное касание могло приходиться на скругление. Для длинной стенки у робота при фиксированном наклоне один сдвиг плоскости может уменьшить наибольшую ошибку по замерам 29, 35 и 36 лишь до 4,45 мм. Расчёт и исходные ограничения сохранены в <a href="metrics/touch-bounds.json">таблице допусков</a>.</p>
+</details>
+<details><summary>Объясняет ли сдвиг нуля суставов ошибку у стенок</summary>
+<p>Для 36 исходных поз последовательно исключались целые места касания. Проверены четыре угла, четыре стенки и три полосы столешницы. При сравнении с плоскостями среднеквадратичная невязка без поправки составляет 3,39 мм. Углы с допустимой поправкой до 0,25° снижают её на исходных замерах до 3,08 мм. На исключённых местах она растёт до 4,15 мм.</p>
+<p>Лучший из восьми вариантов на исключённых местах дал 3,35 мм с дополнительным сдвигом инструмента. При этом в интервал ±3 мм попало 19 из 36 поз вместо 21. Поэтому нулевые положения суставов сохранены. Для уголков здесь сравнивается высота вершины, в основной таблице — расстояние до поверхности. <a href="metrics/touch-kinematics.json">Восемь проверок по группам</a>.</p>
+</details><footer class="caption"><a href="Sorbonne.html">Sorbonne · К отчёту</a><span>UR Base · Z вверх · все линейные размеры в мм</span></footer></main>
+<script>
+'use strict';
+const d=/* DATA */null;
+const $=s=>document.getElementById(s), rows=d.rows;
+const f=(x,n=2)=>Number(x).toLocaleString('ru-RU',{minimumFractionDigits:n,maximumFractionDigits:n}),signed=x=>(x>.00001?'+':'')+f(x);
+const groups={floor:'Стол',side:'Стенка',mid:'Кромка',corner:'Уголок',bottom:'Внизу'};
+const colors={floor:'#8bf1c4',side:'#ffd484',mid:'#add8ff',corner:'#e7bcff',bottom:'#b2c4cd'};
+const name=r=>({guard_near:'Торец X−',guard_far:'Торец X+',Clear_span_outside:'Дальняя стенка',Clear_span_robot:'Стенка у робота',working_surface:'Рабочая поверхность'}[r.part]||'Уголок '+((r.id-1)%4+1));
+const val=r=>r.kind==='corner'?r.unsigned_surface_distance_mm:r.signed_mm;
+const ctx=id=>{const el=$(id),w=el.clientWidth,h=el.clientHeight,pix=Math.min(devicePixelRatio||1,2),c=el.getContext('2d');el.width=Math.round(w*pix);el.height=Math.round(h*pix);c.scale(pix,pix);return [c,w,h]};
+const dot=(c,x,y,r,border,fill,width=1.5)=>{c.beginPath();c.arc(x,y,r,0,Math.PI*2);if(fill){c.fillStyle=fill;c.fill()}if(border){c.strokeStyle=border;c.lineWidth=width;c.stroke()}};
+const line=(c,p,color,w=1,closed=false,fill=null)=>{if(!p.length)return;c.beginPath();c.moveTo(...p[0]);for(let i=1;i<p.length;i++)c.lineTo(...p[i]);if(closed)c.closePath();if(fill){c.fillStyle=fill;c.fill()}if(color){c.strokeStyle=color;c.lineWidth=w;c.stroke()}};
+const text=(c,x,y,s,col='#183940',font='12px system-ui',align='left')=>{c.font=font;c.textAlign=align;c.fillStyle=col;c.fillText(s,x,y)};
+function hull(points){
+ const p=points.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+ const cross=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);
+ function half(s){let r=[];for(const x of s){while(r.length>1&&cross(r[r.length-2],r[r.length-1],x)<=0)r.pop();r.push(x)}r.pop();return r}
+ return half(p).concat(half(p.reverse()))
+}
+let index=rows.findIndex(r=>r.id===32),yaw=-.31,pitch=.78,zoom=1,view='orb',pan=[0,0],hit=[],drag=null,mode='',drawId=0;
+const photos={};for(let k in d.photos){const im=photos[k]=new Image();im.src=d.photos[k].jpg;im.onload=()=>schedule()}
+function schedule(){if(!drawId)drawId=requestAnimationFrame(()=>{drawId=0;paint()})}
+function paint(){
+ const [c,w,h]=ctx('scene'),r=rows[index];
+ const color={clear:['#98d7e8a9','#64c7e31c'],table:['#87abaeac','#40677082'],wall:['#8bc2c6ac','#bde3e32e'],corner:['#bbd0d5','#456771'],metal:['#75949eac','#28424c']};
+ const cosa=Math.cos(yaw),sina=Math.sin(yaw),b=Math.sin(pitch),v=Math.cos(pitch);
+ const u=([x,y,z])=>[x*cosa-y*sina,-(x*sina+y*cosa)*b-(z-90)*v];
+ const center=[w*.5+pan[0],h*.49+pan[1]];
+ const scale=zoom*Math.min((w-45)/(1430*Math.abs(cosa)+680*Math.abs(sina)),(h-50)/((1430*Math.abs(sina)+680*Math.abs(cosa))*b+242*Math.abs(v)));
+ const projection=p=>{let [x,y]=u(p);return [center[0]+scale*x,center[1]+scale*y]};
+ const depth=p=>v*(p[0]*sina+p[1]*cosa)-b*p[2];
+ let locate;const onPhoto=!!mode;
+ if(!mode){
+   if(view!=='front'){
+     for(let j=-7;j<=7;j++)line(c,[projection([100*j,-375,0]),projection([100*j,375,0])],'#2a5058',.8);
+     for(let j=-3;j<=3;j++)line(c,[projection([-770,100*j,0]),projection([770,100*j,0])],'#2a5058',.8);
+   }
+   const patches=d.solids.map(([key,pts])=>[key,hull(pts.map(projection)),depth(pts[0])]).sort((a,b)=>b[2]-a[2]);
+   for(const [key,p]of patches){const pair=color[key];line(c,p,pair[0],key==='corner'||p.length<4?.42:.7,true,pair[1])}
+   const bounds=[0,2].map((j,i)=>{let [x,y]=d.dimensions[j];return [[-1,-1],[1,-1],[1,1],[-1,1]].map(([a,b])=>projection([a*x/2,b*y/2,i*d.modelHeight]))});
+   for(const p of bounds)line(c,p,'#d7f0eeaa',1.25,true);
+   if($('fk').checked){
+     c.setLineDash([6,5]);
+     for(const pts of [d.lowerFK,d.upperFK])line(c,pts.map(projection),'#f4ce81',1.7,true);
+     c.setLineDash([]);
+   }
+   const origin=[37,h-50];
+   const directions=[[[1,0,0],'X','#ffcdbc'],[[0,1,0],'Y','#99edc2'],[[0,0,1],'Z','#aad7ff']];
+   for(const [p,label,col]of directions){
+     let a=u([p[0],p[1],p[2]+90]);
+     if(Math.hypot(...a)<.08)continue;
+     const t=a.map((x,j)=>origin[j]+24*x);
+     line(c,[origin,t],col,1.5);text(c,t[0]+7*a[0]+(label==='Z'?-5:0),t[1]+3+8*a[1]+(label==='Z'?-5:0),label,col,'11px system-ui','center')
+   }
+   const cm=zoom>2?50:100;
+   line(c,[[w-23-scale*cm,h-32],[w-23,h-32]],'#e0f3f2',2);
+   text(c,w-23,h-39,cm+' мм','#cee6e8','12px system-ui','right');
+   locate=x=>projection(x.local_mm);
+ }else{
+   const [iw,ih]=d.photos[mode].size,sc=zoom*Math.min((w-12)/iw,(h-28)/ih);
+   const x0=center[0]-iw*sc/2,y0=center[1]-ih*sc/2-5;
+   if(photos[mode].naturalWidth)c.drawImage(photos[mode],x0,y0,iw*sc,ih*sc);
+   locate=x=>[x0+sc*x.camera_px[mode][0],y0+sc*x.camera_px[mode][1]]
+ }
+ hit=[];
+ function marker(q,i){
+   const selected=index===i;if(!selected&&q.kind==='bottom'&&!$('base').checked)return;
+   const [x,y]=locate(q);if(x<0||x>w||y<0||y>h)return;
+   if(onPhoto){const [ix,iy]=q.camera_px[mode],[iw,ih]=d.photos[mode].size;if(ix<0||iy<0||ix>=iw||iy>=ih)return}
+   hit.push([x,y,i]);let fill=colors[q.kind];
+   if(selected){dot(c,x,y,12,'white','#122c38c9',2);const sign=x>w-68?-1:1;const dy=y<45?1:-1;line(c,[[x,y+dy*13],[x,y+dy*24],[x+10*sign,y+dy*24]],'#fff',1.6);
+      const X=x+(sign>0?7:-47),Y=y<45?y+14:y-35;c.fillStyle='#fffcde';c.fillRect(X,Y,39,22);text(c,X+19,Y+15,'№'+q.id,'#132f34','bold 12px system-ui','center')}
+   dot(c,x,y,selected?6.7:Math.max(4,Math.min(6,w*.0065)),'#12343d',fill,1.5);
+ }
+ rows.forEach((q,i)=>{if(i!==index)marker(q,i)});marker(r,index);
+ $('photoNote').style.display=onPhoto?'block':'none';$('fk').disabled=onPhoto;
+ $('hint').textContent=onPhoto?(hit.some(v=>v[2]===index)?'':'Выбранная точка вне кадра'):(w<550?'Точки можно выбирать касанием':'Потяните для вращения · Shift для сдвига · колесо для масштаба')
+}
+
+function section(){
+ const [c,w,h]=ctx('cut'),q=rows[index];
+ const sc=h/62,x0=.50*w,y0=.53*h,proj=([x,z])=>[x0+sc*x,y0-sc*z];
+ for(let k=-160;k<=160;k+=10)for(let ax=0;ax<2;ax++)line(c,ax?[proj([k,-40]),proj([k,40])]:[proj([-160,k]),proj([160,k])],'#d2dfde');
+ const shades={clear:'#58cce1',table:'#86abad',wall:'#82a3a5',corner:'#8091b7',metal:'#4d6c78'};
+ for(let [key,p]of q.cut.panels)line(c,p.map(proj),'#506f77',.85,true,shades[key]);
+ for(let p of q.cut.pads)line(c,p.map(proj),'#ad6a1e',1.25,true,'#ffc46072');
+ dot(c,x0,y0,4.4,'white','#ac3518',1.55);
+ line(c,[[10,h-12],[10+10*sc,h-12]],'#234e52',2);
+ text(c,10,h-18,'10 мм','#234e52','11px system-ui');
+ text(c,w-8,16,'Z ↑','#234e52','bold 11px system-ui','right')
+}
+function opening(){
+ const [c,w,h]=ctx('opening'),p=([x,y])=>[34+x*(w-58)/255,h-26-y*(h-45)/142];
+ for(let y=0;y<=140;y+=35){line(c,[p([0,y]),p([255,y])],'#cbdfdb');text(c,28,p([0,y])[1]+3,y,'#486867','11px system-ui','right')}
+ for(let x of [0,64,128,192,255])text(c,p([x,0])[0],h-9,x,'#486867','11px system-ui','center');
+ const a=d.gap.slice().sort((x,y)=>x.pre-y.pre);line(c,a.map(r=>p([r.pre,r.gap_mm])),'#005b51',2);
+ for(let r of a){let [x,y]=p([r.pre,r.camera_mm]);dot(c,x,y,3.8,'#ce703d',r.quality==='rgb_plane'?'#ffbf6a':'#fff',1.2)}
+ text(c,w-18,17,'Зазор, мм','#274c51','bold 11px system-ui','right');text(c,w-17,h-38,'PRE','#274c51','bold 11px system-ui','right')
+}
+const counts=a=>a.reduce((s,n)=>s+n,0);
+$('stats').tBodies[0].innerHTML=Object.entries(groups).map(([k,t])=>{
+ const a=rows.filter(q=>q.kind===k).map(q=>Math.abs(val(q)));
+ return '<tr><td>'+t+'</td><td>'+a.length+'</td><td>'+f(counts(a)/a.length)+'</td><td>'+f(Math.sqrt(counts(a.map(x=>x*x))/a.length))+'</td><td>'+f(Math.max(...a))+'</td><td>'+a.filter(x=>x<=3).length+'/'+a.length+'</td></tr>'
+}).join('');
+$('repeat').tBodies[0].innerHTML=d.frame.repeat.map(r=>'<tr><td>'+r.ids.join(' · ')+'</td><td>'+f(r.mean_pair_mm)+'</td><td>'+f(r.repeat_diameter_mm)+'</td></tr>').join('');
+$('choose').innerHTML=rows.map((r,i)=>'<option value="'+i+'">№ '+r.id+' · '+groups[r.kind]+' </option>').join('');
+$('numbers').innerHTML=rows.map((r,i)=>r.kind==='bottom'?'':'<button data-index="'+i+'">'+r.id+'</button>').join('');
+$('records').tBodies[0].innerHTML=rows.map((r,i)=>'<tr data-index="'+i+'" data-kind="'+r.kind+'"><td><button>'+r.id+'</button></td><td style="text-align:left">'+name(r)+'</td><td>'+groups[r.kind]+'</td><td>'+r.at.map(n=>f(n,2)).join('</td><td>')+'</td><td class="'+(Math.abs(val(r))>3?'warn':'good')+'">'+(r.kind==='corner'?f(val(r)):signed(val(r)))+'</td><td>'+signed(r.finite_mm)+'</td><td>'+(r.nearest_link.startsWith('left')?'Левая':'Правая')+'</td></tr>').join('');
+function change(i,bring=false){
+ index=(i+rows.length)%rows.length;let r=rows[index];
+ $('choose').value=String(index);$('part').textContent=name(r);
+ let kind=r.kind,y=val(r);$('value').textContent=(kind=='corner'?f(y):signed(y))+' мм';$('value').className='big '+(Math.abs(y)>3?'warn':'good');
+ $('what').textContent=({floor:'до плоскости стола',side:'до внутренней стенки',bottom:'до внутренней стенки',mid:'до внешней кромки',corner:'до поверхности'})[kind];
+ $('role').textContent=kind==='corner'?'По высоте от плоскости уголков '+signed(r.signed_mm)+' мм. Диаметр трёх подходов '+f(d.frame.repeat[(r.id-1)%4].repeat_diameter_mm)+' мм.':
+ kind==='bottom'?'Дополнительная гипотеза по позе на краю стола. Контакт со стенкой не подтверждён.':
+ kind==='mid'?(r.part.includes('Clear')?'Внешняя сторона прозрачной кромки в центральном проёме.':'Внешний край матовой торцевой панели.'):
+ (y<0?'Пересечение с поверхностью жёсткой модели. ':'Зазор в жёсткой модели. ')+(r.part.includes('Clear')?'Акрил 7 мм и накладка 4,5 мм.':kind==='floor'?'Учитывается наклон рабочей поверхности.':'Матовый акрил толщиной 7 мм.');
+ $('coords').innerHTML='<b>UR Base</b> &nbsp;'+r.at.map(x=>f(x,1)).join('   /   ')+' мм<br><b>Стол</b> &nbsp;'+r.local_mm.map(x=>f(x,1)).join('   /   ')+' мм';
+ for(const el of document.querySelectorAll('[data-index]'))el.classList.toggle(el.tagName==='TR'?'active':'sel',Number(el.dataset.index)===index);
+ if(bring)document.querySelector('.detail').scrollIntoView({block:'start',behavior:'smooth'});
+ schedule();section()
+}
+function resetView(v){
+ view=v;mode=v==='photo'?$('photo').value:'';
+ if(v!=='photo')$('photo').value='';
+ if(v==='orb'){yaw=-.31;pitch=.78}else{yaw=0;pitch=v==='top'?Math.PI/2:0}
+ for(let key of ['orb','top','front'])$(key).setAttribute('aria-pressed',String(v===key));
+ zoom=1;pan=[0,0];schedule()
+}
+function scale(factor,center){
+ let next=Math.min(12,Math.max(.5,zoom*factor));
+ if(center)pan=pan.map((p,j)=>center[j]-(center[j]-p)*next/zoom);
+ zoom=next;schedule()
+}
+$('choose').onchange=e=>change(+e.target.value);$('prev').onclick=()=>change(index-1);$('next').onclick=()=>change(index+1);
+$('filter').onchange=e=>{for(let a of $('records').tBodies[0].rows)a.hidden=e.target.value&&a.dataset.kind!==e.target.value};
+for(let key of ['orb','top','front'])$(key).onclick=()=>resetView(key);
+$('photo').onchange=e=>resetView(e.target.value?'photo':'orb');
+$('fk').onchange=$('base').onchange=schedule;
+$('in').onclick=()=>scale(1.45);$('out').onclick=()=>scale(1/1.45);$('home').onclick=()=>resetView('orb');
+for(let id of ['records','numbers'])$(id).onclick=e=>{let el=e.target.closest('[data-index]');if(el)change(+el.dataset.index,id==='records')};
+function point(e){let r=$('scene').getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+$('scene').onpointerdown=e=>{let [x,y]=point(e);drag={x,y,yaw,pitch,pan:pan.slice(),rotate:view==='orb'&&!e.shiftKey,id:e.pointerId};$('scene').setPointerCapture(e.pointerId)};
+$('scene').onpointermove=e=>{if(!drag||drag.id!==e.pointerId)return;let [x,y]=point(e),dx=x-drag.x,dy=y-drag.y;if(Math.hypot(dx,dy)<4)return;if(drag.rotate){yaw=drag.yaw+dx*.008;pitch=Math.max(.02,Math.min(1.57,drag.pitch+dy*.007))}else pan=[drag.pan[0]+dx,drag.pan[1]+dy];schedule()};
+$('scene').onpointerup=e=>{if(!drag||drag.id!==e.pointerId)return;let [x,y]=point(e);if(Math.hypot(x-drag.x,y-drag.y)<5){
+ let p=hit.map(([u,v,i])=>[Math.hypot(x-u,y-v),i]).filter(a=>a[0]<16).sort((a,b)=>a[0]-b[0]);if(p.length){let k=p.findIndex(a=>a[1]===index);change(p[(k+1)%p.length][1])}
+ }drag=null};
+$('scene').onpointercancel=()=>{drag=null};
+$('scene').onwheel=e=>{e.preventDefault();let [x,y]=point(e);scale(Math.exp(-e.deltaY*.0019),[x-e.target.clientWidth*.5,y-e.target.clientHeight*.49])};
+new ResizeObserver(()=>{schedule();section();opening()}).observe($('stage'));
+window.addEventListener('resize',()=>{schedule();section();opening()});change(index);opening();
+</script></body></html>

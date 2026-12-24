@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru" data-stream><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UR10e · Партия 6 · Sorbonne</title>
+<style>
+*{box-sizing:border-box}body{background:#101618;color:#f3f6f7;font:14px/1.5 system-ui,sans-serif;max-width:1320px;margin:auto;padding:20px;--blue:#a6e2fc}header,nav,.line,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:clamp(20px,3vw,30px);letter-spacing:-.03em}h2{font-size:17px;margin-bottom:10px}
+header{margin-bottom:16px}small,.dim{font-size:13px;color:#b1c2c7}small{color:var(--blue);letter-spacing:.08em}a{color:var(--blue)}nav{margin:12px 0}
+button,select{background:#1b262a;border:1px solid #36484e;font:inherit;color:inherit;border-radius:8px;padding:8px 11px;cursor:pointer}button.active{background:var(--blue);color:#16282f;border-color:transparent;font-weight:600}button:hover,select:hover{border-color:var(--blue)}
+.group{display:flex;flex-wrap:wrap;gap:5px}main{display:grid;grid-template-columns:minmax(0,1fr) 274px;gap:20px}
+#stage{aspect-ratio:16/10;position:relative;overflow:hidden;border-radius:10px;background:#070a0b}video{position:absolute;inset:0;width:100%;height:100%;background:#000;object-fit:fill}video.ref{width:200%;height:150%}
+#status{position:absolute;top:14px;left:14px;background:#101618da;border-radius:6px;padding:5px 10px;color:#a6e2fc;font-size:13px;pointer-events:none}
+#player:fullscreen{background:#060809;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 12px}
+#player:fullscreen #stage{width:min(100%,calc((100vh - 106px)*var(--ratio)));flex:none}
+#player:fullscreen .line,#player:fullscreen input{width:100%}
+#seek{width:100%;margin:12px 0 6px;cursor:pointer;accent-color:var(--blue)}.line{font-variant-numeric:tabular-nums}#toggle{min-width:76px}#pos{font-size:15px}
+aside{background:#172125;border-radius:10px;padding:18px}aside h2{margin-bottom:3px}aside p{color:#bacbd0;margin-bottom:14px}
+#moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;max-height:clamp(210px,32vw,435px);overflow:auto;padding-right:4px;scrollbar-color:#50686f #172125}
+#moves button{text-align:left;padding:6px 8px;display:flex;justify-content:space-between;align-items:baseline}#moves em{font-size:11px;opacity:.8;font-style:normal}
+footer{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;border-top:1px solid #38474b;margin-top:22px;padding-top:18px}td,th{font-variant-numeric:tabular-nums;text-align:right;padding:6px 4px;border-bottom:1px solid #2f3c41}th{font-weight:500;color:#b1c2c7}td:first-child,th:first-child{text-align:left}table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}
+#frameInfo{margin-top:11px}footer p{margin:8px 0}.kpi{font-size:20px;color:var(--blue);font-weight:640}#err{color:#ffc795}
+@media(max-width:890px){main,footer{grid-template-columns:1fr}#moves{max-height:170px;grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}}
+@media(max-width:580px){body{padding:10px}button,select{font-size:13px;padding:7px}#status{top:6px;left:6px;font-size:11px}#toggle{min-width:64px}.line{gap:6px}table{font-size:12px}#pos{font-size:13px}header{gap:4px}aside{padding:10px}footer{gap:14px}.kpi{font-size:16px}}
+</style>
+<header><div><small>SORBONNE · ПАРТИЯ 6 · STUDIO</small><h1>Гукеш — Синдаров &nbsp;0–1</h1></div><div class="dim">50 полуходов &nbsp; · &nbsp; 61 перенос &nbsp; · &nbsp; 28 мин 45 с &nbsp; · &nbsp; 15 Гц</div></header>
+<nav><div class="group" id="cams"><button data-c="left">Слева</button><button data-c="right">Справа</button><button data-c="shoulder_down">Плечо</button><button data-c="wrist">Запястье</button></div>
+<div class="group" id="version"><button data-m="">UR10e · NVIDIA</button><button data-m="atlas-">Прежняя модель</button><button data-m="real-">Запись</button></div></nav>
+<main><div><section id="player"><div id="stage"><video id="v" muted playsinline preload="auto"></video><div id="status"></div></div>
+<input type="range" min="0" max="25869" value="259" id="seek" aria-label="Кадр партии">
+<div class="line"><div class="group"><button id="toggle">Пуск</button><button id="prev" title="На кадр назад">−1</button><button id="next" title="На кадр вперёд">+1</button></div>
+<span id="pos"></span><div class="group"><select id="speed" aria-label="Скорость"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select><button id="fs">Экран</button></div></div>
+</section><div class="dim" id="frameInfo"></div><p id="err"></p></div>
+<aside><h2 id="now"></h2><p id="detail"></p><div id="moves"></div></aside></main>
+<footer><section><div class="row"><h2>Сходство с записью</h2><select id="area" aria-label="Область сравнения"><option value="total">Все камеры</option><option value="one">Эта камера</option></select></div>
+<table><thead><tr><th>Область</th><th>Прежняя</th><th>NVIDIA</th><th>Контуры, px</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="dim">Средняя абсолютная ошибка RGB на канал до сжатия, шкала 0–255. Последний столбец показывает симметричное расстояние между контурами записи и нового MP4. Меньше — ближе к записи. Маска рабочей зоны строится по геометрии каждого рендера.</p></section>
+<section><h2>Время рендера · RTX 5090</h2><div class="kpi" id="rt"></div><p id="perf"></p>
+<p class="dim">Один полный запуск с воспроизведением измеренной кинематики. Время включает четыре камеры, чтение записи, создание масок, сравнение RGB и запись MP4. Подготовка траекторий и анализ контуров измерены отдельно. Физика захватов повторно не рассчитывалась.</p>
+<div class="group"><a href="game6/moves.csv">Ходы</a> · <a href="game6/areas.csv">Ошибки</a> · <a href="game6/time.csv">Время</a> · <a id="direct">Исходный рендер</a></div></section></footer>
+<script src="game6/numbers.js"></script>
+<script src="game6/ur.js"></script></html>

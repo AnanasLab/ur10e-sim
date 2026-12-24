@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+name=$1; shift
+mkdir -p logs
+printf '%s\t%s\t' "$(date -Ins)" "$name" >>logs/commands.tsv
+printf '%q ' "$@" >>logs/commands.tsv; echo >>logs/commands.tsv
+export PYTHONPATH=$PWD OMP_NUM_THREADS=5 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 MUJOCO_GL=egl PYTHONUNBUFFERED=1
+nohup setsid bash -c 'name=$1; shift; echo $$ >logs/"$name".pid; date -Ins; "$@"; code=$?; echo "$code" >logs/"$name".exit; date -Ins; exit $code' -- "$name" "$@" >"logs/$name.log" 2>&1 </dev/null &
+echo "$name $!"

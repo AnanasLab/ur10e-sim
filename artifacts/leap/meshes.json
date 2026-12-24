@@ -1,0 +1,170 @@
+[
+  {
+    "name": "housing",
+    "material": "burgundy",
+    "diffuse": [
+      0.035,
+      0.008,
+      0.01
+    ],
+    "rough": 0.32,
+    "tex": null,
+    "triangles": 7382
+  },
+  {
+    "name": "lid",
+    "material": "burgundy",
+    "diffuse": [
+      0.035,
+      0.008,
+      0.01
+    ],
+    "rough": 0.32,
+    "tex": null,
+    "triangles": 10878
+  },
+  {
+    "name": "lcd_left",
+    "material": "screen",
+    "diffuse": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rough": 0.26,
+    "tex": "lcd_left.png",
+    "triangles": 404
+  },
+  {
+    "name": "lcd_right",
+    "material": "screen",
+    "diffuse": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "rough": 0.26,
+    "tex": "lcd_right.png",
+    "triangles": 404
+  },
+  {
+    "name": "key_0",
+    "material": "pale",
+    "diffuse": [
+      0.57,
+      0.53,
+      0.47
+    ],
+    "rough": 0.31,
+    "tex": null,
+    "triangles": 756
+  },
+  {
+    "name": "key_1",
+    "material": "pale",
+    "diffuse": [
+      0.57,
+      0.53,
+      0.47
+    ],
+    "rough": 0.31,
+    "tex": null,
+    "triangles": 756
+  },
+  {
+    "name": "key_2",
+    "material": "pale",
+    "diffuse": [
+      0.57,
+      0.53,
+      0.47
+    ],
+    "rough": 0.31,
+    "tex": null,
+    "triangles": 756
+  },
+  {
+    "name": "label_0",
+    "material": "marking",
+    "diffuse": [
+      0.85,
+      0.82,
+      0.77
+    ],
+    "rough": 0.43,
+    "tex": null,
+    "triangles": 81
+  },
+  {
+    "name": "label_1",
+    "material": "marking",
+    "diffuse": [
+      0.85,
+      0.82,
+      0.77
+    ],
+    "rough": 0.43,
+    "tex": null,
+    "triangles": 95
+  },
+  {
+    "name": "label_2",
+    "material": "marking",
+    "diffuse": [
+      0.85,
+      0.82,
+      0.77
+    ],
+    "rough": 0.43,
+    "tex": null,
+    "triangles": 8
+  },
+  {
+    "name": "label_3",
+    "material": "marking",
+    "diffuse": [
+      0.85,
+      0.82,
+      0.77
+    ],
+    "rough": 0.43,
+    "tex": null,
+    "triangles": 107
+  },
+  {
+    "name": "label_4",
+    "material": "marking",
+    "diffuse": [
+      0.85,
+      0.82,
+      0.77
+    ],
+    "rough": 0.43,
+    "tex": null,
+    "triangles": 2
+  },
+  {
+    "name": "paddle_left",
+    "material": "pale",
+    "diffuse": [
+      0.57,
+      0.53,
+      0.47
+    ],
+    "rough": 0.31,
+    "tex": null,
+    "triangles": 5498
+  },
+  {
+    "name": "paddle_right",
+    "material": "pale",
+    "diffuse": [
+      0.57,
+      0.53,
+      0.47
+    ],
+    "rough": 0.31,
+    "tex": null,
+    "triangles": 5498
+  }
+]

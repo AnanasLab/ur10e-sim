@@ -1,0 +1,1087 @@
+[
+  {
+    "pose": 0,
+    "step": 0,
+    "visible": 621475,
+    "uncovered": 0,
+    "changed": 29564
+  },
+  {
+    "pose": 0,
+    "step": 1,
+    "visible": 621620,
+    "uncovered": 0,
+    "changed": 29656
+  },
+  {
+    "pose": 0,
+    "step": 2,
+    "visible": 621732,
+    "uncovered": 0,
+    "changed": 29804
+  },
+  {
+    "pose": 0,
+    "step": 3,
+    "visible": 621339,
+    "uncovered": 0,
+    "changed": 29986
+  },
+  {
+    "pose": 0,
+    "step": 4,
+    "visible": 620704,
+    "uncovered": 0,
+    "changed": 30438
+  },
+  {
+    "pose": 0,
+    "step": 5,
+    "visible": 620102,
+    "uncovered": 0,
+    "changed": 30699
+  },
+  {
+    "pose": 0,
+    "step": 6,
+    "visible": 620047,
+    "uncovered": 0,
+    "changed": 31210
+  },
+  {
+    "pose": 0,
+    "step": 7,
+    "visible": 621984,
+    "uncovered": 0,
+    "changed": 31387
+  },
+  {
+    "pose": 0,
+    "step": 8,
+    "visible": 626341,
+    "uncovered": 0,
+    "changed": 31181
+  },
+  {
+    "pose": 0,
+    "step": 9,
+    "visible": 631635,
+    "uncovered": 0,
+    "changed": 31587
+  },
+  {
+    "pose": 0,
+    "step": 10,
+    "visible": 637476,
+    "uncovered": 0,
+    "changed": 32861
+  },
+  {
+    "pose": 0,
+    "step": 11,
+    "visible": 644063,
+    "uncovered": 0,
+    "changed": 33491
+  },
+  {
+    "pose": 0,
+    "step": 12,
+    "visible": 647768,
+    "uncovered": 0,
+    "changed": 33121
+  },
+  {
+    "pose": 0,
+    "step": 13,
+    "visible": 649618,
+    "uncovered": 0,
+    "changed": 31532
+  },
+  {
+    "pose": 0,
+    "step": 14,
+    "visible": 650872,
+    "uncovered": 0,
+    "changed": 28473
+  },
+  {
+    "pose": 0,
+    "step": 15,
+    "visible": 651219,
+    "uncovered": 0,
+    "changed": 24382
+  },
+  {
+    "pose": 0,
+    "step": 16,
+    "visible": 651227,
+    "uncovered": 0,
+    "changed": 19845
+  },
+  {
+    "pose": 0,
+    "step": 17,
+    "visible": 651264,
+    "uncovered": 0,
+    "changed": 15147
+  },
+  {
+    "pose": 0,
+    "step": 18,
+    "visible": 651702,
+    "uncovered": 0,
+    "changed": 10952
+  },
+  {
+    "pose": 0,
+    "step": 19,
+    "visible": 651451,
+    "uncovered": 0,
+    "changed": 7289
+  },
+  {
+    "pose": 0,
+    "step": 20,
+    "visible": 650888,
+    "uncovered": 0,
+    "changed": 4016
+  },
+  {
+    "pose": 0,
+    "step": 21,
+    "visible": 650233,
+    "uncovered": 0,
+    "changed": 873
+  },
+  {
+    "pose": 0,
+    "step": 22,
+    "visible": 649917,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 23,
+    "visible": 649541,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 24,
+    "visible": 649239,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 25,
+    "visible": 648808,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 26,
+    "visible": 648431,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 27,
+    "visible": 648154,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 28,
+    "visible": 648034,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 29,
+    "visible": 648020,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 0,
+    "step": 30,
+    "visible": 648002,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 0,
+    "visible": 866747,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 1,
+    "visible": 866619,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 2,
+    "visible": 866210,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 3,
+    "visible": 865560,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 4,
+    "visible": 864681,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 5,
+    "visible": 863533,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 6,
+    "visible": 862032,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 7,
+    "visible": 860155,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 1,
+    "step": 8,
+    "visible": 857958,
+    "uncovered": 0,
+    "changed": 219
+  },
+  {
+    "pose": 1,
+    "step": 9,
+    "visible": 855383,
+    "uncovered": 0,
+    "changed": 366
+  },
+  {
+    "pose": 1,
+    "step": 10,
+    "visible": 852275,
+    "uncovered": 0,
+    "changed": 998
+  },
+  {
+    "pose": 1,
+    "step": 11,
+    "visible": 848995,
+    "uncovered": 0,
+    "changed": 1710
+  },
+  {
+    "pose": 1,
+    "step": 12,
+    "visible": 845217,
+    "uncovered": 0,
+    "changed": 2961
+  },
+  {
+    "pose": 1,
+    "step": 13,
+    "visible": 840390,
+    "uncovered": 0,
+    "changed": 6149
+  },
+  {
+    "pose": 1,
+    "step": 14,
+    "visible": 829282,
+    "uncovered": 0,
+    "changed": 8016
+  },
+  {
+    "pose": 1,
+    "step": 15,
+    "visible": 819346,
+    "uncovered": 0,
+    "changed": 9299
+  },
+  {
+    "pose": 1,
+    "step": 16,
+    "visible": 812907,
+    "uncovered": 0,
+    "changed": 11112
+  },
+  {
+    "pose": 1,
+    "step": 17,
+    "visible": 790324,
+    "uncovered": 0,
+    "changed": 10260
+  },
+  {
+    "pose": 1,
+    "step": 18,
+    "visible": 773172,
+    "uncovered": 0,
+    "changed": 12277
+  },
+  {
+    "pose": 1,
+    "step": 19,
+    "visible": 773783,
+    "uncovered": 0,
+    "changed": 14888
+  },
+  {
+    "pose": 1,
+    "step": 20,
+    "visible": 773461,
+    "uncovered": 0,
+    "changed": 16888
+  },
+  {
+    "pose": 1,
+    "step": 21,
+    "visible": 772921,
+    "uncovered": 0,
+    "changed": 19146
+  },
+  {
+    "pose": 1,
+    "step": 22,
+    "visible": 772747,
+    "uncovered": 0,
+    "changed": 20680
+  },
+  {
+    "pose": 1,
+    "step": 23,
+    "visible": 772961,
+    "uncovered": 0,
+    "changed": 22127
+  },
+  {
+    "pose": 1,
+    "step": 24,
+    "visible": 772694,
+    "uncovered": 0,
+    "changed": 22752
+  },
+  {
+    "pose": 1,
+    "step": 25,
+    "visible": 772889,
+    "uncovered": 0,
+    "changed": 23331
+  },
+  {
+    "pose": 1,
+    "step": 26,
+    "visible": 772753,
+    "uncovered": 0,
+    "changed": 23485
+  },
+  {
+    "pose": 1,
+    "step": 27,
+    "visible": 766533,
+    "uncovered": 0,
+    "changed": 23388
+  },
+  {
+    "pose": 1,
+    "step": 28,
+    "visible": 759636,
+    "uncovered": 0,
+    "changed": 22784
+  },
+  {
+    "pose": 1,
+    "step": 29,
+    "visible": 757128,
+    "uncovered": 0,
+    "changed": 22675
+  },
+  {
+    "pose": 1,
+    "step": 30,
+    "visible": 756302,
+    "uncovered": 0,
+    "changed": 22665
+  },
+  {
+    "pose": 2,
+    "step": 0,
+    "visible": 777737,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 1,
+    "visible": 777645,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 2,
+    "visible": 777323,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 3,
+    "visible": 776739,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 4,
+    "visible": 776023,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 5,
+    "visible": 775064,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 6,
+    "visible": 773917,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 7,
+    "visible": 772627,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 8,
+    "visible": 771568,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 9,
+    "visible": 770707,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 10,
+    "visible": 770048,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 11,
+    "visible": 769558,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 12,
+    "visible": 769172,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 13,
+    "visible": 768934,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 14,
+    "visible": 768443,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 15,
+    "visible": 767608,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 16,
+    "visible": 766480,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 17,
+    "visible": 765039,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 18,
+    "visible": 763518,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 19,
+    "visible": 761907,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 20,
+    "visible": 759918,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 21,
+    "visible": 758303,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 22,
+    "visible": 756613,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 23,
+    "visible": 754643,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 24,
+    "visible": 752869,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 25,
+    "visible": 751314,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 26,
+    "visible": 749876,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 27,
+    "visible": 748671,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 28,
+    "visible": 747738,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 29,
+    "visible": 747142,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 2,
+    "step": 30,
+    "visible": 746954,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 0,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 1,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 2,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 3,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 4,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 5,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 6,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 7,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 8,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 9,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 10,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 11,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 12,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 13,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 14,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 15,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 16,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 17,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 18,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 19,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 20,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 21,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 22,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 23,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 24,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 25,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 26,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 27,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 28,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 29,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 3,
+    "step": 30,
+    "visible": 869895,
+    "uncovered": 0,
+    "changed": 0
+  },
+  {
+    "pose": 4,
+    "step": 0,
+    "visible": 835908,
+    "uncovered": 0,
+    "changed": 3435
+  },
+  {
+    "pose": 4,
+    "step": 1,
+    "visible": 835870,
+    "uncovered": 0,
+    "changed": 3524
+  },
+  {
+    "pose": 4,
+    "step": 2,
+    "visible": 835713,
+    "uncovered": 0,
+    "changed": 3715
+  },
+  {
+    "pose": 4,
+    "step": 3,
+    "visible": 835435,
+    "uncovered": 0,
+    "changed": 4049
+  },
+  {
+    "pose": 4,
+    "step": 4,
+    "visible": 834947,
+    "uncovered": 0,
+    "changed": 4565
+  },
+  {
+    "pose": 4,
+    "step": 5,
+    "visible": 834408,
+    "uncovered": 0,
+    "changed": 5221
+  },
+  {
+    "pose": 4,
+    "step": 6,
+    "visible": 833818,
+    "uncovered": 0,
+    "changed": 6158
+  },
+  {
+    "pose": 4,
+    "step": 7,
+    "visible": 833225,
+    "uncovered": 0,
+    "changed": 7621
+  },
+  {
+    "pose": 4,
+    "step": 8,
+    "visible": 832436,
+    "uncovered": 0,
+    "changed": 9267
+  },
+  {
+    "pose": 4,
+    "step": 9,
+    "visible": 831633,
+    "uncovered": 0,
+    "changed": 10695
+  },
+  {
+    "pose": 4,
+    "step": 10,
+    "visible": 830757,
+    "uncovered": 0,
+    "changed": 12569
+  },
+  {
+    "pose": 4,
+    "step": 11,
+    "visible": 830855,
+    "uncovered": 0,
+    "changed": 14586
+  },
+  {
+    "pose": 4,
+    "step": 12,
+    "visible": 832550,
+    "uncovered": 0,
+    "changed": 16956
+  },
+  {
+    "pose": 4,
+    "step": 13,
+    "visible": 833564,
+    "uncovered": 0,
+    "changed": 18590
+  },
+  {
+    "pose": 4,
+    "step": 14,
+    "visible": 833506,
+    "uncovered": 0,
+    "changed": 20260
+  },
+  {
+    "pose": 4,
+    "step": 15,
+    "visible": 834194,
+    "uncovered": 0,
+    "changed": 21311
+  },
+  {
+    "pose": 4,
+    "step": 16,
+    "visible": 833902,
+    "uncovered": 0,
+    "changed": 21668
+  },
+  {
+    "pose": 4,
+    "step": 17,
+    "visible": 822247,
+    "uncovered": 0,
+    "changed": 22216
+  },
+  {
+    "pose": 4,
+    "step": 18,
+    "visible": 817950,
+    "uncovered": 0,
+    "changed": 22563
+  },
+  {
+    "pose": 4,
+    "step": 19,
+    "visible": 815221,
+    "uncovered": 0,
+    "changed": 22329
+  },
+  {
+    "pose": 4,
+    "step": 20,
+    "visible": 812810,
+    "uncovered": 0,
+    "changed": 21699
+  },
+  {
+    "pose": 4,
+    "step": 21,
+    "visible": 810550,
+    "uncovered": 0,
+    "changed": 21238
+  },
+  {
+    "pose": 4,
+    "step": 22,
+    "visible": 809639,
+    "uncovered": 0,
+    "changed": 20855
+  },
+  {
+    "pose": 4,
+    "step": 23,
+    "visible": 808365,
+    "uncovered": 0,
+    "changed": 20438
+  },
+  {
+    "pose": 4,
+    "step": 24,
+    "visible": 807367,
+    "uncovered": 0,
+    "changed": 20237
+  },
+  {
+    "pose": 4,
+    "step": 25,
+    "visible": 807130,
+    "uncovered": 0,
+    "changed": 20024
+  },
+  {
+    "pose": 4,
+    "step": 26,
+    "visible": 807176,
+    "uncovered": 0,
+    "changed": 19930
+  },
+  {
+    "pose": 4,
+    "step": 27,
+    "visible": 807001,
+    "uncovered": 0,
+    "changed": 19899
+  },
+  {
+    "pose": 4,
+    "step": 28,
+    "visible": 806660,
+    "uncovered": 0,
+    "changed": 19909
+  },
+  {
+    "pose": 4,
+    "step": 29,
+    "visible": 806624,
+    "uncovered": 0,
+    "changed": 19958
+  },
+  {
+    "pose": 4,
+    "step": 30,
+    "visible": 806533,
+    "uncovered": 0,
+    "changed": 20046
+  }
+]

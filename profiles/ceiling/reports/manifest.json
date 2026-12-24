@@ -1,0 +1,137 @@
+{
+  "frame": "UR Base",
+  "unit": "m",
+  "sources": {
+    "inside_west": [
+      397
+    ],
+    "inside_east": [
+      198
+    ],
+    "panel_outer": [
+      205
+    ],
+    "panel_lip": [
+      397
+    ],
+    "cabinet_front": [
+      198
+    ],
+    "cabinet_back": [
+      397
+    ],
+    "cabinet_side": [
+      173
+    ],
+    "cabinet_top": [
+      397
+    ],
+    "extrusion": [
+      173
+    ],
+    "coil_red": [
+      172
+    ],
+    "coil_rear": [
+      353
+    ],
+    "coil_side": [
+      349
+    ],
+    "red_wire": [
+      172
+    ],
+    "black_wire": [
+      349
+    ]
+  },
+  "fit": {
+    "west_panel": {
+      "scan": [
+        397,
+        370
+      ],
+      "inliers": 286,
+      "median_m": -0.8326034558881937,
+      "mad_m": 0.004452868699781232
+    },
+    "east_panel": {
+      "scan": [
+        198,
+        200,
+        431
+      ],
+      "inliers": 322,
+      "median_m": 0.8180604899709663,
+      "mad_m": 0.004630449339466325
+    },
+    "cabinet_top": {
+      "scan": [
+        198,
+        370,
+        397
+      ],
+      "inliers": 186,
+      "median_m": -0.3363415521538249,
+      "mad_m": 0.0033999668178044673
+    },
+    "cabinet_bottom": {
+      "scan": [
+        198,
+        200
+      ],
+      "inliers": 28,
+      "median_m": -0.627335464541351,
+      "mad_m": 0.02395134402519361
+    }
+  },
+  "cabinet_bounds": [
+    [
+      -0.23248952254190436,
+      0.4964053879500472,
+      -0.627335464541351
+    ],
+    [
+      0.22788215725166738,
+      0.725420146225823,
+      -0.3363415521538249
+    ]
+  ],
+  "approximate": [
+    "extrusion sections and support spacing",
+    "thin wires",
+    "carpet shading"
+  ],
+  "near": [
+    "inside_west",
+    "panel_outer",
+    "panel_lip",
+    "inside_east",
+    "cabinet_top",
+    "cabinet_front",
+    "cabinet_back",
+    "cabinet_side",
+    "extrusion",
+    "coil_red",
+    "coil_rear",
+    "coil_side",
+    "red_wire",
+    "black_wire"
+  ],
+  "room_source": "room-next/clear",
+  "sha256": "5b257d712c7ea7d0f30b95df3b214e42f350a47791d6d2ac5d3afc7a96619a52",
+  "far_count": 3211,
+  "far_source": "/home/robot/robot-splat-v2/splat_urbase/point_cloud.ply",
+  "far_extent": [
+    [
+      -3.72,
+      -8.4,
+      -0.84
+    ],
+    [
+      0.9,
+      -3.83,
+      0.075
+    ]
+  ]
+}

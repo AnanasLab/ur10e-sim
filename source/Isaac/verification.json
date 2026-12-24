@@ -1,0 +1,10 @@
+{
+  "meshes": 377,
+  "static_colliders": 75,
+  "pieces": 32,
+  "splats": 147569,
+  "clear_sheets": [
+    "/World/PhysicalStand/Clear_span_outside/Clear_span_outside",
+    "/World/PhysicalStand/Clear_span_robot/Clear_span_robot"
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess-design/camera-renders/real-left.png": [
+    "left file",
+    "photo",
+    "on",
+    "high",
+    "Реальные кадры игры 004215, 268,933 с. Ломаная белая дорожка на акриле и насыщенные участки стоек на боковых камерах. Для обозначений и поворотов см. real-source.json и сверку пикселей."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess-design/camera-renders/real-right.png": [
+    "right file",
+    "photo",
+    "on",
+    "high",
+    "Реальные кадры игры 004215, 268,933 с. Ломаная белая дорожка на акриле и насыщенные участки стоек на боковых камерах. Для обозначений и поворотов см. real-source.json и сверку пикселей."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess-design/camera-renders/real-shoulder_down.png": [
+    "shoulder_down",
+    "photo",
+    "on",
+    "high",
+    "Реальные кадры игры 004215, 268,933 с. Ломаная белая дорожка на акриле и насыщенные участки стоек на боковых камерах. Для обозначений и поворотов см. real-source.json и сверку пикселей."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess-design/camera-renders/real-wrist.png": [
+    "wrist",
+    "photo",
+    "on",
+    "high",
+    "Реальные кадры игры 004215, 268,933 с. Ломаная белая дорожка на акриле и насыщенные участки стоек на боковых камерах. Для обозначений и поворотов см. real-source.json и сверку пикселей."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess-design/camera-renders/real-views.jpg": [
+    "four views",
+    "edit-real",
+    "on",
+    "high",
+    "Сводный вид кадров real-*.png из 004215 при 268,933 с. Яркие ленты и U-образное отражение."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess-design/camera-renders/calibration-check.jpg": [
+    "four views",
+    "edit-mixed",
+    "on",
+    "high",
+    "Сверка с реальными кадрами 004215 и картинками matched. Метка света относится к реальным фрагментам."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live2.png": [
+    "wrist",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/live2.png": [
+    "wrist",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live3.png": [
+    "shoulder_down",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/live3.png": [
+    "shoulder_down",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/repeat1-2.png": [
+    "wrist",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/repeat1-3.png": [
+    "shoulder_down",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/repeat2-2.png": [
+    "wrist",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/repeat2-3.png": [
+    "shoulder_down",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/repeat3-2.png": [
+    "wrist",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/repeat3-3.png": [
+    "shoulder_down",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live0.png": [
+    "cam0",
+    "photo",
+    "off",
+    "medium",
+    "Обзор и повторы 10 декабря. На запястье виден прямоугольник под дальней стенкой, на плече пара потолочных отражений по краям. Ломаных полос нет. Стойка cam0 тёмная. Белый баланс различается."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live0.jpg": [
+    "cam0",
+    "edit-real",
+    "off",
+    "medium",
+    "Вариант снимка live 10 декабря. Сверка с парой live2 и live3. Блик потолка без контура от LED."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live2.jpg": [
+    "wrist",
+    "edit-real",
+    "off",
+    "medium",
+    "Вариант снимка live 10 декабря. Сверка с парой live2 и live3. Блик потолка без контура от LED."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/live3.jpg": [
+    "shoulder_down",
+    "edit-real",
+    "off",
+    "medium",
+    "Вариант снимка live 10 декабря. Сверка с парой live2 и live3. Блик потолка без контура от LED."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/vision/live.png": [
+    "wrist",
+    "edit-real",
+    "off",
+    "medium",
+    "Вариант снимка live 10 декабря. Сверка с парой live2 и live3. Блик потолка без контура от LED."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/cameras/annotated.jpg": [
+    "detail",
+    "crop / annotation",
+    "unknown",
+    "low",
+    "Отдельный фрагмент или разметка доски и часов. По фрагменту свет не установлен. Не участвовал в калибровке."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/fit-real/real-fit.jpg": [
+    "detail",
+    "crop / annotation",
+    "unknown",
+    "low",
+    "Отдельный фрагмент или разметка доски и часов. По фрагменту свет не установлен. Не участвовал в калибровке."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/vision/board.png": [
+    "detail",
+    "crop / annotation",
+    "unknown",
+    "low",
+    "Отдельный фрагмент или разметка доски и часов. По фрагменту свет не установлен. Не участвовал в калибровке."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/vision/clock.jpg": [
+    "detail",
+    "crop / annotation",
+    "unknown",
+    "low",
+    "Отдельный фрагмент или разметка доски и часов. По фрагменту свет не установлен. Не участвовал в калибровке."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/check-real.jpg": [
+    "detail",
+    "crop / annotation",
+    "unknown",
+    "low",
+    "Отдельный фрагмент или разметка доски и часов. По фрагменту свет не установлен. Не участвовал в калибровке."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/four/shoulder_down.jpg": [
+    "shoulder_down",
+    "edit-real",
+    "off",
+    "high",
+    "Сжатый вид сцены Four. Нет свечения вертикалей и отражения ломаной полосы. Сверка с оригиналами Four и партией 000622."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/four/wrist.jpg": [
+    "wrist",
+    "edit-real",
+    "off",
+    "high",
+    "Сжатый вид сцены Four. Нет свечения вертикалей и отражения ломаной полосы. Сверка с оригиналами Four и партией 000622."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/reference3/left-real.jpg": [
+    "left",
+    "edit-real",
+    "off",
+    "high",
+    "Сжатый вид сцены Four. Нет свечения вертикалей и отражения ломаной полосы. Сверка с оригиналами Four и партией 000622."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/reference3/right-real.jpg": [
+    "right",
+    "edit-real",
+    "off",
+    "high",
+    "Сжатый вид сцены Four. Нет свечения вертикалей и отражения ломаной полосы. Сверка с оригиналами Four и партией 000622."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/reference3/shoulder_down-real.jpg": [
+    "shoulder_down",
+    "edit-real",
+    "off",
+    "high",
+    "Сжатый вид сцены Four. Нет свечения вертикалей и отражения ломаной полосы. Сверка с оригиналами Four и партией 000622."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/reference3/wrist-real.jpg": [
+    "wrist",
+    "edit-real",
+    "off",
+    "high",
+    "Сжатый вид сцены Four. Нет свечения вертикалей и отражения ломаной полосы. Сверка с оригиналами Four и партией 000622."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/lightfit/real.png": [
+    "wrist / detail",
+    "crop / edit-real",
+    "unknown",
+    "low",
+    "Крупный план или отдельная копия без однозначной метки освещения. Не используется ни как независимая съёмка, ни для подгонки."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/board.jpg": [
+    "wrist / detail",
+    "crop / edit-real",
+    "unknown",
+    "low",
+    "Крупный план или отдельная копия без однозначной метки освещения. Не используется ни как независимая съёмка, ни для подгонки."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/lightfit-training/real-b7.jpg": [
+    "wrist / detail",
+    "crop / edit-real",
+    "unknown",
+    "low",
+    "Крупный план или отдельная копия без однозначной метки освещения. Не используется ни как независимая съёмка, ни для подгонки."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/real.jpg": [
+    "wrist / detail",
+    "crop / edit-real",
+    "unknown",
+    "low",
+    "Крупный план или отдельная копия без однозначной метки освещения. Не используется ни как независимая съёмка, ни для подгонки."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/vision/missed-bishop.png": [
+    "render",
+    "simulation",
+    "n/a",
+    "n/a",
+    "Контрольный синтетический кадр. Примеры ошибок Cycles и MuJoCo описаны в VISION.md, разметка и вид симулятора в RESULTS.md."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/evidence/vision/unknown-clock.png": [
+    "render",
+    "simulation",
+    "n/a",
+    "n/a",
+    "Контрольный синтетический кадр. Примеры ошибок Cycles и MuJoCo описаны в VISION.md, разметка и вид симулятора в RESULTS.md."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/overlay.png": [
+    "render",
+    "simulation",
+    "n/a",
+    "n/a",
+    "Контрольный синтетический кадр. Примеры ошибок Cycles и MuJoCo описаны в VISION.md, разметка и вид симулятора в RESULTS.md."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/outputs/chess/recognition.png": [
+    "render",
+    "simulation",
+    "n/a",
+    "n/a",
+    "Контрольный синтетический кадр. Примеры ошибок Cycles и MuJoCo описаны в VISION.md, разметка и вид симулятора в RESULTS.md."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/right.jpg": [
+    "render",
+    "simulation",
+    "n/a",
+    "n/a",
+    "Контрольный синтетический кадр. Примеры ошибок Cycles и MuJoCo описаны в VISION.md, разметка и вид симулятора в RESULTS.md."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/vision/IMG_1277.mp4.jpg": [
+    "phone",
+    "video thumbnail",
+    "unknown",
+    "low",
+    "Образец из ролика с телефона. Не отдельная съёмка и не наблюдение о свете. Для вывода о состоянии лент см. полный ролик."
+  ],
+  "/Users/user/Documents/Codex/2026-12-10/new-chat/work/vision/IMG_1279.mp4.jpg": [
+    "phone",
+    "video thumbnail",
+    "unknown",
+    "low",
+    "Образец из ролика с телефона. Не отдельная съёмка и не наблюдение о свете. Для вывода о состоянии лент см. полный ролик."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/1.jpg": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/2.jpg": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/detail.jpg": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/four/a.png": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/four/b.png": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/four/close.png": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/four/test.png": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/guard.jpg": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/l.jpg": [
+    "phone / calibration",
+    "detail",
+    "unknown",
+    "low",
+    "Угол, кромка или снимок меток. Свечение не определяется надёжно. Не включён в подгонку."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/led19.jpg": [
+    "phone",
+    "detail",
+    "on",
+    "high",
+    "Крупно снята светящаяся лента на стойке. Соответствует обходу IMG_1272 с LED on."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/led4.jpg": [
+    "phone",
+    "detail",
+    "on",
+    "high",
+    "Крупно снята светящаяся лента на стойке. Соответствует обходу IMG_1272 с LED on."
+  ],
+  "/Users/user/Documents/Codex/2026-12-09/new-chat-5/work/led7.jpg": [
+    "phone",
+    "detail",
+    "on",
+    "high",
+    "Крупно снята светящаяся лента на стойке. Соответствует обходу IMG_1272 с LED on."
+  ]
+}

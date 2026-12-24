@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorbonne · Камеры</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script defer src="ui.js"></script>
+</head><body>
+<header><div class="bar">
+<div id="brand"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M2 9l14-7 14 7-14 7L2 9Zm0 7 14 7 14-7M2 23l14 7 14-7"/></svg>Sorbonne</div>
+<nav id="nav" aria-label="Сценарии">
+<button data-g="motion">Движение</button><button data-g="static">Партии</button><button data-g="fold">Блик 8×4</button><button data-g="native">Сцены</button><button data-g="bench">Замеры</button></nav>
+<span class="chip host">RTX 5090</span>
+</div></header>
+<main id="viewer" hidden>
+<section class="top">
+<div class="between"><div id="cams" class="switch" aria-label="Камеры"></div>
+<span id="res" class="mono muted"></span></div>
+<div class="between"><select id="scene" aria-label="Запись или сцена"></select><span class="chip" id="series"></span><span class="chip mono" id="led"></span></div>
+</section>
+<section class="desk">
+<div class="left">
+<div class="pair">
+<div class="choice"><b class="id a">A</b><select id="a" aria-label="Изображение A"></select><button id="rawa" class="raw mono" title="Показать RGB до коррекции объектива и цвета" aria-pressed="false">RAW</button></div>
+<button id="swap" aria-label="Поменять местами" title="Поменять A и B местами">⇄</button>
+<div class="choice"><b class="id b">B</b><select id="b" aria-label="Изображение B"></select><button id="rawb" class="raw mono" title="Показать RGB до коррекции объектива и цвета" aria-pressed="false">RAW</button></div>
+</div>
+<div class="stage" id="stage">
+<div id="paircanvas">
+<canvas id="canvas" width="1280" height="720" aria-label="Сравнение изображений"></canvas>
+<div id="swipe"><span id="handle">‹ ›</span></div>
+<input type="range" id="slider" aria-label="Граница изображений" min="0" max="1000" value="500">
+</div>
+<div id="busy" aria-live="polite">Загружаю кадры…</div>
+</div>
+<div class="tools">
+<div id="layout" class="switch" aria-label="Способ сравнения">
+<button data-view="wipe">Срез</button><button data-view="side">Рядом</button><button data-view="diff">Разница ×3</button><button data-view="a">A</button><button data-view="b">B</button></div>
+<label id="showDelay" hidden><input type="checkbox" id="delay"> Учесть задержку камеры</label>
+<label id="showMarks"><input type="checkbox" id="marks" checked> Центры</label>
+<div class="righttools">
+<button id="minus" aria-label="Уменьшить">−</button><button id="zoom" class="mono" title="Сбросить увеличение">1×</button><button id="plus" aria-label="Увеличить">+</button>
+<button id="large" title="Развернуть сравнение" aria-label="Развернуть сравнение">⛶</button>
+</div>
+</div>
+<div id="seek">
+<button id="prev" title="Предыдущий кадр ←" aria-label="Предыдущий кадр">‹</button>
+<button id="play" title="Запустить или остановить" aria-label="Воспроизвести">▶</button>
+<button id="next" title="Следующий кадр →" aria-label="Следующий кадр">›</button>
+<input type="range" id="timeline" aria-label="Позиция в записи" min="0" value="0">
+<output id="counter" class="mono"></output><select id="rate" title="Темп просмотра по сети" aria-label="Темп просмотра"><option value="2">2 к/с</option><option value="5" selected>5 к/с</option><option value="10">10 к/с</option><option value="15">15 к/с</option></select>
+</div>
+<div id="position" class="mono"></div>
+<div class="guide" id="guide"></div>
+</div>
+<aside>
+<div id="info"></div>
+<div id="stats"></div>
+<div id="perf"></div>
+</aside>
+</section>
+<details id="more"><summary>Условия сравнения и обозначения</summary>
+<div class="prose">
+<p>Кадры в браузере сжаты WebP. Измерения выполнены на несжатых массивах до создания превью. При воспроизведении используются миниатюры до 512 пикселей по ширине. Пауза загружает полный размер. Темп просмотра ограничен сетью.</p>
+<p>Перетащите границу A/B. Колёсико над кадром меняет масштаб, при увеличении перетаскивайте изображение. Точный срез доступен за белую ручку. Стрелки переключают позы. Двойной щелчок возвращает исходный масштаб.</p>
+<p>RAW показывает цветной буфер рендера в выходном разрешении до дисторсии и тоновой кривой. Это уже RGB с тональной обработкой самого рендера. Observation включает коррекцию оптики и цвета. Пространственные маски применимы только к observation. В разнице показан утроенный модуль разности пикселей двух превью, обрезанный до 255.</p>
+<p>MAE усредняет абсолютные отклонения каналов RGB от записи в шкале 0–255. Для SSIM берётся яркость на изображении шириной до 960 пикселей. F1 контуров использует Canny и допуск 2 пикселя. ΔE76 считается по медианам видимых пустых клеток центральных рядов. Для C и F данные о цвете при подгонке кривой пропускались.</p>
+<p>«Без фона» включает стенд, робота и предметы. Маски получены отдельно из геометрии, без подгонки к пикселям оцениваемого рендера. Тени оценены по перепаду яркости на двух полосах у доски, где видны и отражения. Разделимость фигур показывает долю пар, в которых белая фигура светлее чёрной.</p>
+<p>Камеры записывали асинхронно. В движении позы взяты из плана, время привязано по оптическому потоку плечевой камеры. «Δt» обозначает сдвиг ближайшего кадра данной камеры относительно целевого момента. Время в симуляции здесь отсчитывается от конца прогрева. Смена качества не вызывает физический шаг.</p>
+<p>Серия 8×4 использует свою калибровку и доску. Часть кинематики восстановлена. Яркость на видимых тёмных полях нормирована отдельно для каждого ракурса. Ширина блика равна 2,355 стандартного отклонения его видимого распределения вдоль оси. Это оценка по отражению на доске, ограниченная маской. В этой серии воспроизводятся позы без моделирования переноса пешки.</p>
+<p>Физика Isaac Sim работает на CPU в отдельном процессе. GL и Cycles в обоих движках внешние. RTX работает в Isaac Sim, при выборе MuJoCo используется как внешний рендер. MJ обозначает штатный растеризатор MuJoCo. Все режимы измерены без браузера.</p>
+</div></details>
+</main>
+<main id="bench" hidden>
+<section class="titlebar"><div><h1>Скорость и качество</h1><p>Четыре камеры · 240 Гц физики · по 3 серии из 15 шагов после прогрева</p></div><div id="kind" class="switch"><button data-kind="motion">Движение</button><button data-kind="static">Покой</button></div></section>
+<div class="tablebox"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+<div id="footnotes" class="prose"></div>
+</main>
+<div id="boot" role="status">Загружаю сравнение…</div>
+</body></html>

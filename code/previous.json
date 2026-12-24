@@ -1,0 +1,395 @@
+{
+  "fit": {
+    "shoulder_down": {
+      "max_vertex_mm": 0.18915305117233466,
+      "median_vertex_mm": 0.09780783581141303,
+      "front": [
+        72.58640476590104,
+        -112.00208840572635,
+        458.0164571791974
+      ],
+      "axes": [
+        [
+          -0.3530444661492937,
+          0.5098678575132899,
+          0.7844707596820719
+        ],
+        [
+          0.9356065437354293,
+          0.1923810981939043,
+          0.2960234929480285
+        ],
+        [
+          1.5517874368370063e-05,
+          0.8384654321631364,
+          -0.5449547860388791
+        ]
+      ]
+    },
+    "shoulder_up": {
+      "max_vertex_mm": 8.52387885133588e-05,
+      "median_vertex_mm": 4.930294680597408e-05,
+      "front": [
+        47.315714498227685,
+        -119.39907188430203,
+        427.38800010012926
+      ],
+      "axes": [
+        [
+          -0.3549378790979062,
+          0.7658169530854925,
+          0.5362308237581391
+        ],
+        [
+          0.9348898876239277,
+          0.290748085634153,
+          0.20358400899529192
+        ],
+        [
+          8.828626623998532e-17,
+          0.5735764509347709,
+          -0.8191520340773575
+        ]
+      ]
+    },
+    "wrist": {
+      "max_vertex_mm": 0.16466172809257898,
+      "median_vertex_mm": 0.10455064943851583,
+      "front": [
+        -3.5385725826161583,
+        159.99534728695124,
+        95.66630076662221
+      ],
+      "axes": [
+        [
+          -0.999995736449444,
+          0.0029171713925530787,
+          0.00013112588863530076
+        ],
+        [
+          0.0001212643583237934,
+          -0.003380431187117234,
+          0.9999942789736063
+        ],
+        [
+          0.0029175979653819004,
+          0.9999900313483396,
+          0.0033800630255609587
+        ]
+      ]
+    },
+    "C1": {
+      "front": [
+        -796.934962272644,
+        -927.8956055641174,
+        635.1257562637329
+      ],
+      "axes": [
+        [
+          -0.1398083339224537,
+          0.5884702647840482,
+          0.7963393605937232
+        ],
+        [
+          0.9900661423769422,
+          0.07095985965342934,
+          0.12138258539348225
+        ],
+        [
+          0.014921912902442581,
+          0.8053989357970109,
+          -0.5925452647117975
+        ]
+      ],
+      "stereo_mm": 94.99997012516201
+    },
+    "C2": {
+      "front": [
+        737.0433211326599,
+        -1007.7899992465973,
+        654.060959815979
+      ],
+      "axes": [
+        [
+          -0.32830120852753675,
+          -0.6020829254330072,
+          -0.7278148579009572
+        ],
+        [
+          -0.9445372019568414,
+          0.20253905637733152,
+          0.25850997033252116
+        ],
+        [
+          -0.008233504654742735,
+          0.7723173451009707,
+          -0.6351835387171871
+        ]
+      ],
+      "stereo_mm": 94.99994452109362
+    }
+  },
+  "removed": [
+    "/World/UR10e/shoulder_link/shoulder_down_D415",
+    "/World/UR10e/shoulder_link/shoulder_up_D415",
+    "/World/UR10e/shoulder_link/shoulder_camera_mount_plate",
+    "/World/UR10e/wrist_3_link/tool0/wrist_D405",
+    "/World/UR10e/wrist_3_link/tool0/C5_wrist_camera_plate",
+    "/World/PhysicalStand/C2_fixed_far_pan_head/C2_fixed_far_pan_head",
+    "/World/PhysicalStand/C1_fixed_near_upper_axis_cap__1_001/C1_fixed_near_upper_axis_cap__1_001",
+    "/World/PhysicalStand/C2_fixed_far_tilt_head/C2_fixed_far_tilt_head",
+    "/World/PhysicalStand/C1_fixed_near_stereo_rim_1/C1_fixed_near_stereo_rim_1",
+    "/World/PhysicalStand/C1_fixed_near_head_link/C1_fixed_near_head_link",
+    "/World/PhysicalStand/C2_fixed_far_platform_clamp/C2_fixed_far_platform_clamp",
+    "/World/PhysicalStand/C1_fixed_near_stereo_glass_1/C1_fixed_near_stereo_glass_1",
+    "/World/PhysicalStand/C1_fixed_near_tilt_clamp_shaft/C1_fixed_near_tilt_clamp_shaft",
+    "/World/PhysicalStand/C1_fixed_near_stereo_rim_2/C1_fixed_near_stereo_rim_2",
+    "/World/PhysicalStand/C1_fixed_near_tilt_clamp/C1_fixed_near_tilt_clamp",
+    "/World/PhysicalStand/C1_fixed_near_stereo_glass_2/C1_fixed_near_stereo_glass_2",
+    "/World/PhysicalStand/C1_fixed_near_pan_head/C1_fixed_near_pan_head",
+    "/World/PhysicalStand/C2_fixed_far_upper_axis/C2_fixed_far_upper_axis",
+    "/World/PhysicalStand/C2_fixed_far_stereo_rim_1/C2_fixed_far_stereo_rim_1",
+    "/World/PhysicalStand/C1_fixed_near_tilt_head/C1_fixed_near_tilt_head",
+    "/World/PhysicalStand/C2_fixed_far_quick_release_link/C2_fixed_far_quick_release_link",
+    "/World/PhysicalStand/C2_fixed_far_lens_face/C2_fixed_far_lens_face",
+    "/World/PhysicalStand/C2_fixed_far_upper_axis_cap__1/C2_fixed_far_upper_axis_cap__1",
+    "/World/PhysicalStand/C1_fixed_near_platform_clamp/C1_fixed_near_platform_clamp",
+    "/World/PhysicalStand/C2_fixed_far_upper_axis_cap__1_001/C2_fixed_far_upper_axis_cap__1_001",
+    "/World/PhysicalStand/C1_fixed_near_quick_release_link/C1_fixed_near_quick_release_link",
+    "/World/PhysicalStand/C2_fixed_far_head_link/C2_fixed_far_head_link",
+    "/World/PhysicalStand/C1_fixed_near_quick_release_plate/C1_fixed_near_quick_release_plate",
+    "/World/PhysicalStand/C2_fixed_far_stereo_glass_1/C2_fixed_far_stereo_glass_1",
+    "/World/PhysicalStand/C2_fixed_far_tilt_clamp_shaft/C2_fixed_far_tilt_clamp_shaft",
+    "/World/PhysicalStand/C1_fixed_near_upper_axis/C1_fixed_near_upper_axis",
+    "/World/PhysicalStand/C2_fixed_far_stereo_rim_2/C2_fixed_far_stereo_rim_2",
+    "/World/PhysicalStand/C2_fixed_far_tilt_clamp/C2_fixed_far_tilt_clamp",
+    "/World/PhysicalStand/C2_fixed_far_quick_release_plate/C2_fixed_far_quick_release_plate",
+    "/World/PhysicalStand/C1_fixed_near_upper_axis_cap__1/C1_fixed_near_upper_axis_cap__1",
+    "/World/PhysicalStand/C2_fixed_far_stereo_glass_2/C2_fixed_far_stereo_glass_2",
+    "/World/PhysicalStand/C1_fixed_near_lens_face/C1_fixed_near_lens_face",
+    "/World/UR10e/shoulder_link/shoulder_camera_base_support",
+    "/World/UR10e/shoulder_link/shoulder_camera_arm_lower",
+    "/World/UR10e/shoulder_link/shoulder_camera_elbow",
+    "/World/UR10e/shoulder_link/shoulder_camera_post",
+    "/World/UR10e/shoulder_link/shoulder_camera_lower_sleeve",
+    "/World/UR10e/shoulder_link/shoulder_camera_upper_sleeve",
+    "/World/UR10e/shoulder_link/shoulder_camera_upper_plate_1",
+    "/World/UR10e/shoulder_link/shoulder_camera_upper_plate_2",
+    "/World/UR10e/wrist_3_link/tool0/C5_flange_tab_minus1",
+    "/World/UR10e/wrist_3_link/tool0/C5_flange_tab_plus1",
+    "/World/UR10e/wrist_3_link/tool0/C5_wrist_camera_adapter",
+    "/World/UR10e/wrist_3_link/tool0/C5_right_angle_usb_plug",
+    "/World/UR10e/wrist_3_link/tool0/wrist_adapter_26mm"
+  ],
+  "materials": {
+    "Print": [
+      [
+        0.018,
+        0.019,
+        0.022
+      ],
+      0.57,
+      0.02
+    ],
+    "Rubber": [
+      [
+        0.006,
+        0.007,
+        0.009
+      ],
+      0.69,
+      0.0
+    ],
+    "Anodized": [
+      [
+        0.026,
+        0.028,
+        0.032
+      ],
+      0.36,
+      0.62
+    ],
+    "Profile": [
+      [
+        0.59,
+        0.608,
+        0.62
+      ],
+      0.32,
+      0.68
+    ],
+    "Satin": [
+      [
+        0.69,
+        0.693,
+        0.68
+      ],
+      0.32,
+      0.52
+    ],
+    "Steel": [
+      [
+        0.62,
+        0.602,
+        0.56
+      ],
+      0.235,
+      0.82
+    ],
+    "Brass": [
+      [
+        0.78,
+        0.464,
+        0.133
+      ],
+      0.305,
+      0.74
+    ],
+    "Glass": [
+      [
+        0.005,
+        0.006,
+        0.009
+      ],
+      0.173,
+      0.12
+    ],
+    "Channel": [
+      [
+        0.029,
+        0.03,
+        0.032
+      ],
+      0.395,
+      0.03
+    ],
+    "Rim": [
+      [
+        0.085,
+        0.087,
+        0.093
+      ],
+      0.34,
+      0.42
+    ],
+    "Optic": [
+      [
+        0.015,
+        0.035,
+        0.057
+      ],
+      0.155,
+      0.42
+    ],
+    "Coating": [
+      [
+        0.072,
+        0.106,
+        0.133
+      ],
+      0.235,
+      0.32
+    ]
+  },
+  "triangles": {
+    "/World/PhysicalStand/Rounded_corner_1/Printed_corner": 1916,
+    "/World/PhysicalStand/Rounded_corner_2/Printed_corner_001": 1916,
+    "/World/PhysicalStand/Rounded_corner_3/Printed_corner_002": 1916,
+    "/World/PhysicalStand/Rounded_corner_4/Printed_corner_003": 1916,
+    "/World/UR10e/shoulder_link/Rig1290/C3_RealSense_D415_Satin": 10659,
+    "/World/UR10e/shoulder_link/Rig1290/C3_RealSense_D415_Glass": 572,
+    "/World/UR10e/shoulder_link/Rig1290/C3_RealSense_D415_Rim": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C3_RealSense_D415_Rubber": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C3_RealSense_D415_Coating": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C3_RealSense_D415_Optic": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C3_Seat_Print": 372,
+    "/World/UR10e/shoulder_link/Rig1290/C3_Seat_Steel": 768,
+    "/World/UR10e/shoulder_link/Rig1290/C3_Seat_Rubber": 96,
+    "/World/UR10e/shoulder_link/Rig1290/C4_RealSense_D415_Satin": 10659,
+    "/World/UR10e/shoulder_link/Rig1290/C4_RealSense_D415_Glass": 572,
+    "/World/UR10e/shoulder_link/Rig1290/C4_RealSense_D415_Rim": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C4_RealSense_D415_Rubber": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C4_RealSense_D415_Coating": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C4_RealSense_D415_Optic": 448,
+    "/World/UR10e/shoulder_link/Rig1290/C4_Seat_Print": 372,
+    "/World/UR10e/shoulder_link/Rig1290/C4_Seat_Steel": 768,
+    "/World/UR10e/shoulder_link/Rig1290/C4_Seat_Rubber": 96,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_RealSense_D405_Satin": 3892,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_RealSense_D405_Glass": 348,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_RealSense_D405_Rim": 224,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_RealSense_D405_Rubber": 224,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_RealSense_D405_Coating": 224,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_RealSense_D405_Optic": 224,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_Seat_Print": 124,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_Seat_Rim": 124,
+    "/World/UR10e/wrist_3_link/Rig1290/C5_Seat_Rubber": 124,
+    "/World/UR10e/shoulder_link/Rig1290/Shoulder_Riser_Rubber": 1168,
+    "/World/UR10e/shoulder_link/Rig1290/Shoulder_Riser_Steel": 1536,
+    "/World/UR10e/shoulder_link/Rig1290/Shoulder_Riser_Print": 2524,
+    "/World/UR10e/shoulder_link/Rig1290/Lower_profile_Profile": 384,
+    "/World/UR10e/shoulder_link/Rig1290/Elbow_Print": 332,
+    "/World/UR10e/shoulder_link/Rig1290/Elbow_Rubber": 392,
+    "/World/UR10e/shoulder_link/Rig1290/Elbow_Steel": 1152,
+    "/World/UR10e/shoulder_link/Rig1290/Vertical_profile_Profile": 384,
+    "/World/UR10e/shoulder_link/Rig1290/Camera_fork_Print": 504,
+    "/World/UR10e/shoulder_link/Rig1290/Camera_fork_Rubber": 1220,
+    "/World/UR10e/shoulder_link/Rig1290/Camera_fork_Steel": 576,
+    "/World/UR10e/wrist_3_link/Rig1290/Flange_Anodized": 352,
+    "/World/UR10e/wrist_3_link/Rig1290/Flange_Rubber": 1104,
+    "/World/UR10e/wrist_3_link/Rig1290/Flange_Rim": 120,
+    "/World/UR10e/wrist_3_link/Rig1290/Wrist_plate_Rubber": 516,
+    "/World/UR10e/wrist_3_link/Rig1290/Wrist_plate_Steel": 1152,
+    "/World/UR10e/wrist_3_link/Rig1290/Wrist_plate_Print": 808,
+    "/World/UR10e/left_inner_knuckle/Rig1290/Robotiq_pivots_Rubber": 192,
+    "/World/UR10e/left_inner_knuckle/Rig1290/Robotiq_pivots_Steel": 384,
+    "/World/UR10e/left_inner_knuckle/Rig1290/Robotiq_pivots_Rim": 48,
+    "/World/UR10e/left_outer_finger/Rig1290/Robotiq_pivots_Rubber": 384,
+    "/World/UR10e/left_outer_finger/Rig1290/Robotiq_pivots_Steel": 768,
+    "/World/UR10e/left_outer_finger/Rig1290/Robotiq_pivots_Rim": 96,
+    "/World/UR10e/left_outer_knuckle/Rig1290/Robotiq_pivots_Rubber": 192,
+    "/World/UR10e/left_outer_knuckle/Rig1290/Robotiq_pivots_Steel": 384,
+    "/World/UR10e/left_outer_knuckle/Rig1290/Robotiq_pivots_Rim": 48,
+    "/World/UR10e/right_inner_knuckle/Rig1290/Robotiq_pivots_Rubber": 192,
+    "/World/UR10e/right_inner_knuckle/Rig1290/Robotiq_pivots_Steel": 384,
+    "/World/UR10e/right_inner_knuckle/Rig1290/Robotiq_pivots_Rim": 48,
+    "/World/UR10e/right_outer_finger/Rig1290/Robotiq_pivots_Rubber": 384,
+    "/World/UR10e/right_outer_finger/Rig1290/Robotiq_pivots_Steel": 768,
+    "/World/UR10e/right_outer_finger/Rig1290/Robotiq_pivots_Rim": 96,
+    "/World/UR10e/right_outer_knuckle/Rig1290/Robotiq_pivots_Rubber": 192,
+    "/World/UR10e/right_outer_knuckle/Rig1290/Robotiq_pivots_Steel": 384,
+    "/World/UR10e/right_outer_knuckle/Rig1290/Robotiq_pivots_Rim": 48,
+    "/World/PhysicalStand/Rig1290/C1_RealSense_D455_Satin": 51162,
+    "/World/PhysicalStand/Rig1290/C1_RealSense_D455_Glass": 676,
+    "/World/PhysicalStand/Rig1290/C1_RealSense_D455_Rim": 560,
+    "/World/PhysicalStand/Rig1290/C1_RealSense_D455_Rubber": 608,
+    "/World/PhysicalStand/Rig1290/C1_RealSense_D455_Coating": 560,
+    "/World/PhysicalStand/Rig1290/C1_RealSense_D455_Optic": 560,
+    "/World/PhysicalStand/Rig1290/C1_RealSense_D455_Steel": 384,
+    "/World/PhysicalStand/Rig1290/C1_Hinges_Anodized": 1680,
+    "/World/PhysicalStand/Rig1290/C1_Hinges_Rubber": 1168,
+    "/World/PhysicalStand/Rig1290/C1_Hinges_Brass": 1528,
+    "/World/PhysicalStand/Rig1290/C1_QuickRelease_Anodized": 708,
+    "/World/PhysicalStand/Rig1290/C1_QuickRelease_Rubber": 268,
+    "/World/PhysicalStand/Rig1290/C1_QuickRelease_Steel": 384,
+    "/World/PhysicalStand/Rig1290/C1_QuickRelease_Brass": 320,
+    "/World/PhysicalStand/Rig1290/C2_RealSense_D455_Satin": 51162,
+    "/World/PhysicalStand/Rig1290/C2_RealSense_D455_Glass": 676,
+    "/World/PhysicalStand/Rig1290/C2_RealSense_D455_Rim": 560,
+    "/World/PhysicalStand/Rig1290/C2_RealSense_D455_Rubber": 608,
+    "/World/PhysicalStand/Rig1290/C2_RealSense_D455_Coating": 560,
+    "/World/PhysicalStand/Rig1290/C2_RealSense_D455_Optic": 560,
+    "/World/PhysicalStand/Rig1290/C2_RealSense_D455_Steel": 384,
+    "/World/PhysicalStand/Rig1290/C2_Hinges_Anodized": 1680,
+    "/World/PhysicalStand/Rig1290/C2_Hinges_Rubber": 1168,
+    "/World/PhysicalStand/Rig1290/C2_Hinges_Brass": 1528,
+    "/World/PhysicalStand/Rig1290/C2_QuickRelease_Anodized": 708,
+    "/World/PhysicalStand/Rig1290/C2_QuickRelease_Rubber": 268,
+    "/World/PhysicalStand/Rig1290/C2_QuickRelease_Steel": 384,
+    "/World/PhysicalStand/Rig1290/C2_QuickRelease_Brass": 320,
+    "/World/PhysicalStand/Rig1290/Corner_feet_Print": 3552,
+    "/World/PhysicalStand/Rig1290/Corner_feet_Rubber": 1472,
+    "/World/PhysicalStand/Rig1290/Corner_feet_Steel": 1536,
+    "/World/PhysicalStand/Rig1290/Corner_fasteners_Steel": 8640,
+    "/World/PhysicalStand/Rig1290/Corner_fasteners_Rim": 2688
+  }
+}
