@@ -1,18 +1,14 @@
-# UR10e · Цифровой двойник Sorbonne
+# Sorbonne · Цифровой двойник UR10e
 
-<!-- film-start -->
-<p align="center"><a href="https://github.com/AnanasLab/ur10e-sim/releases/download/gallery-v1/rig-rev2.mp4"><img src="media/demo.gif" alt="Камеры и захват в модели Sorbonne"></a><br><sub>Камеры и захват в модели Sorbonne</sub></p>
+Как проверить, что виртуальная рука попадает в ту же клетку, что и настоящая? Воспроизводим записанное движение UR10e в модели и ставим рядом два вида на доску. По краям клеток легко заметить даже небольшое смещение захвата.
 
-**[▶ Скачать демо](https://github.com/AnanasLab/ur10e-sim/releases/download/gallery-v1/rig-rev2.mp4)** &nbsp; · &nbsp; **[Галерея · 13 видео](GALLERY.md)** &nbsp; · &nbsp; [Все файлы](https://github.com/AnanasLab/ur10e-sim/releases/tag/gallery-v1)
+<p align="center"><a href="https://github.com/AnanasLab/ur10e-sim/releases/download/gallery-v1/replay-hd.mp4"><img src="media/demo.gif" alt="Слева — камера стенда, справа — цифровой двойник"></a><br><sub>Слева — камера стенда, справа — цифровой двойник</sub></p>
 
-<sub>ANANASLAB &nbsp; / &nbsp; UR10e</sub> &nbsp; [Шахматы](https://github.com/AnanasLab/ur10e-chess) &nbsp; · &nbsp; [Зимний хакатон](https://github.com/AnanasLab/ur10e-winter) &nbsp; · &nbsp; [Настольный теннис](https://github.com/AnanasLab/ur10e-pingpong)
-<!-- film-end -->
+**[Сравнение целиком · 1:02](https://github.com/AnanasLab/ur10e-sim/releases/download/gallery-v1/replay-hd.mp4)** · [Видеогалерея](GALLERY.md)
 
-**Один стенд · Два физических движка · Четыре синхронных ракурса**
+В Sorbonne можно наблюдать [перенос предмета с четырёх ракурсов](https://github.com/AnanasLab/ur10e-sim/releases/download/gallery-v1/transfer.mp4) и сравнивать, как MuJoCo и Isaac Sim рассчитывают контакт с захватом. Физический движок и рендерер выбираются независимо.
 
 [Python API](docs/api.md) · [Камеры D415](docs/D415.md) · [Контроль геометрии](proof/verified.json) · [Скорость рендеринга](docs/benchmarks/speed-quality.csv)
-
-Здесь можно воспроизвести движение руки, проверить контакты предметов и сравнить кадры MuJoCo и Isaac Sim. Для сравнения физики оба решателя могут передавать состояние одному рендереру. Для сравнения графики можно оставить движение неизменным и переключать рендереры.
 
 ## Первый эксперимент на Mac или Linux
 
@@ -90,3 +86,7 @@ sha256sum --quiet -c external.sha256
 ## Настройка путей
 
 В открытой версии `robot-lab`, `/home/robot` и `/Users/user` служат примерами. Укажите собственные пути и псевдонимы в локальной конфигурации. Офлайн-проверки не требуют доступа к стенду.
+
+---
+
+<sub>ANANASLAB &nbsp; / &nbsp; UR10e</sub> &nbsp; [Шахматы](https://github.com/AnanasLab/ur10e-chess) &nbsp; · &nbsp; [Зимний хакатон](https://github.com/AnanasLab/ur10e-winter) &nbsp; · &nbsp; [Настольный теннис](https://github.com/AnanasLab/ur10e-pingpong)
